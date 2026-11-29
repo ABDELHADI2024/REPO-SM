@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "MadrassaOS SMS",
+    "slug": "sms-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ma.madrassaos.sms"
+    },
+    "android": {
+      "package": "ma.madrassaos.sms",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E5EFF"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "TODO"
+      }
+    }
+  }
+}
