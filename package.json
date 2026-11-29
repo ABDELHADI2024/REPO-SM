@@ -1,28 +1,15 @@
 {
-  "name": "sms-antigravity-prototype-integre",
-  "version": "3.1.15",
+  "name": "sms-pro-v1",
+  "version": "1.0.0",
   "private": true,
-  "description": "SCHOOL MANAGMENT SYSTEM · prototype web local",
-  "engines": {
-    "node": ">=22"
-  },
+  "description": "SMS PRO V1 - SaaS de gestion scolaire (MadrassaOS) - Monorepo pnpm",
   "scripts": {
-    "start": "node serveur.cjs",
-    "test": "node scripts/test-all.cjs",
-    "recette": "node scripts/recette-gestion.cjs",
-    "recette:v262": "node scripts/recette-v262.cjs",
-    "recette:v27": "node scripts/recette-v27.cjs",
-    "recette:v271": "node scripts/recette-v271.cjs",
-    "recette:v312": "node scripts/recette-v312-browser.cjs",
-    "recette:complement": "node scripts/recette-complement.cjs",
-    "catalogue": "node scripts/generer-catalogue.cjs",
-    "manifest:v3114": "node scripts/create-manifest-v3114.cjs",
-    "verify:manifest:v3114": "node scripts/verify-manifest-v3114.cjs",
-    "manifest:v3115": "node scripts/create-manifest-v3115.cjs",
-    "verify:manifest:v3115": "node scripts/verify-manifest-v3115.cjs"
+    "build": "pnpm -r build",
+    "dev:web": "pnpm --filter @sms/web dev",
+    "dev:mobile": "pnpm --filter @sms/mobile start",
+    "test": "pnpm --filter @sms/core test",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
   },
-  "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6"
-  }
+  "engines": { "node": ">=20" }
 }
