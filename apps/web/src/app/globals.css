@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #0f766e;
+  --brand-secondary: #f59e0b;
+}
+
+html[dir='rtl'] .flip-rtl { transform: scaleX(-1); }
