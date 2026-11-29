@@ -1,0 +1,2692 @@
+﻿[
+    {
+        "path":  ".gitignore",
+        "sha256":  "b4a42fd2c40bb43d03fe2e8eb08f5488d12f93867461af097b6d1281b6fc88f8",
+        "size":  144
+    },
+    {
+        "path":  "AGENTS.md",
+        "sha256":  "07213208288d49a2e362571ac228af991f02250a8b8b6d8dd6eaf14d66665d87",
+        "size":  4883
+    },
+    {
+        "path":  "analyze-json.cjs",
+        "sha256":  "dd15b8e8f4db44a74ccfd5d2e09e68954a7e0d3e3373742cfb90e9ef4108066b",
+        "size":  1217
+    },
+    {
+        "path":  "CHANGELOG_V3115.md",
+        "sha256":  "852aee3cbd12ab0225a9c3b88cf047ba547558db1b08bae04b0cc684b5e5d39d",
+        "size":  1348
+    },
+    {
+        "path":  "fix-json.cjs",
+        "sha256":  "2155f67e3fd6c65be9702831cf4aa954c8190c2992b806ebebf8baf9b2e8a7d1",
+        "size":  7943
+    },
+    {
+        "path":  "LANCER.cmd",
+        "sha256":  "459ebba8cd21c121e2f3b33551955c0c0ffb6fc29d280bcc07312b871d8a89e3",
+        "size":  392
+    },
+    {
+        "path":  "MANIFEST-3.1.1.sha256",
+        "sha256":  "1918b4e524df1961a68ac85f0f9b82a943c0e8fa7168ea9271ff0ffdcc1e95bd",
+        "size":  38491
+    },
+    {
+        "path":  "MANIFEST-3.1.11.sha256",
+        "sha256":  "7b0cc1486565c601170dbcefe56bb54432915c911fa5420320352ed36c4683ba",
+        "size":  15511
+    },
+    {
+        "path":  "MANIFEST-3.1.12.sha256",
+        "sha256":  "97c9b1308997a34da83f20c88a23c1187faf40959a12ede78aa501a6d2e8fcd8",
+        "size":  15815
+    },
+    {
+        "path":  "MANIFEST-3.1.13.sha256",
+        "sha256":  "c7adfc0d25fddfc975e3a62933fc21366dd4bd84641f1dae61b3b26e73c5191c",
+        "size":  15904
+    },
+    {
+        "path":  "MANIFEST-3.1.14.sha256",
+        "sha256":  "70d3ff0bbf1367c1aa325d5bd5ef29e7ca4ef973adb84b6953aff1c5dc79f4d0",
+        "size":  16373
+    },
+    {
+        "path":  "MANIFEST-3.1.15.sha256",
+        "sha256":  "3bac5af7ab64cfed4c0963bd6d11f06d9fff67d3e89540682d19222b002a89b9",
+        "size":  16658
+    },
+    {
+        "path":  "MANIFEST-3.1.2.sha256",
+        "sha256":  "617c9040b7c573c2268fcc94f9eff978a430e3327869f9e2bc810557d4adfaab",
+        "size":  40595
+    },
+    {
+        "path":  "MANIFEST-3.1.3.sha256",
+        "sha256":  "bb012dfdbe7475fd5db2ad9526ec77d135d5f5a69e0abb0913a7ee39391d3b8b",
+        "size":  39566
+    },
+    {
+        "path":  "MANIFEST-3.1.4.sha256",
+        "sha256":  "2eee698a31435a1e16430407c0927ec281d29e0d2054d79cccee79e5f06fc1d6",
+        "size":  39764
+    },
+    {
+        "path":  "MANIFEST-3.1.6.sha256",
+        "sha256":  "a2b134cf49f04e487f9bf1dd0118e607e8ec57e80987300f43950927953ce7c2",
+        "size":  56544
+    },
+    {
+        "path":  "MANIFEST-3.1.8.sha256",
+        "sha256":  "16cf3d735765fff6daa76ed37ba05757b01139b652a047f9f8564e07d89a588f",
+        "size":  57015
+    },
+    {
+        "path":  "MANIFEST-3.1.9.sha256",
+        "sha256":  "c9625148cb116649b186799e2775ceaa66ca83cfb579c73d0ed6f16a9a6be213",
+        "size":  57395
+    },
+    {
+        "path":  "MANIFEST-v2.1.sha256",
+        "sha256":  "3209efc5ce2f84e2f0c188c53731fd9593f6fca9dd8b0404d64ae70b3bc1c5bb",
+        "size":  13532
+    },
+    {
+        "path":  "MANIFEST-v2.2.sha256",
+        "sha256":  "ea21146f80efad381c9dc6316d108ecc939d00e9576580671d0bb3c0624e1c35",
+        "size":  14984
+    },
+    {
+        "path":  "MANIFEST-v2.3.sha256",
+        "sha256":  "1f02aa660c78b60d827c2645266bc938f6252cb6e0920bca2a92cb015f12587a",
+        "size":  15177
+    },
+    {
+        "path":  "MANIFEST-v2.4.sha256",
+        "sha256":  "38af6573248c3d72e97bcc494ed46edf9e6eeb6ea962d5a891b5b1a8712a7c7e",
+        "size":  15264
+    },
+    {
+        "path":  "MANIFEST-v2.5.1.sha256",
+        "sha256":  "484f5647400fae6ce264227dcda17bbd2d543a3e127da19437b418fc8c7b8583",
+        "size":  15531
+    },
+    {
+        "path":  "MANIFEST-v2.5.2.sha256",
+        "sha256":  "8ddb09d0ffb74935b22ee199de089b7d3a09ca01645fa880a1b1ea3508dece7f",
+        "size":  15620
+    },
+    {
+        "path":  "MANIFEST-v2.5.sha256",
+        "sha256":  "ef8458dbb091849b5b169674fd1e966befbfa5c9f4c1a1be456f28d21419c637",
+        "size":  15444
+    },
+    {
+        "path":  "MANIFEST-v2.6.1.sha256",
+        "sha256":  "de980e2a6c5a2678d45c1fa6de9599ea260fa7f6b9aed1c187eb4b73a1b6d1e6",
+        "size":  19113
+    },
+    {
+        "path":  "MANIFEST-v2.6.2.sha256",
+        "sha256":  "79783050fcf754daf6e9d40fd768ecea7bdf3af9c76f36a612820338cf88ba5a",
+        "size":  34353
+    },
+    {
+        "path":  "MANIFEST-v2.6.sha256",
+        "sha256":  "69a7d4fdc72745a772d8de306bb9faff7ceba21bd02b613f1c7cf18168d6f6a4",
+        "size":  15709
+    },
+    {
+        "path":  "MANIFEST-v2.7.1.sha256",
+        "sha256":  "186a2891e491fbd603f562a1361ea18de4f717acef93b2941158350c53624c6a",
+        "size":  36569
+    },
+    {
+        "path":  "MANIFEST-v2.7.sha256",
+        "sha256":  "1ffe787a9c068ed955b4115a6bf6da52e688a2c2a2f42d9aea44f6dd577386cb",
+        "size":  34907
+    },
+    {
+        "path":  "MANIFEST-v3.sha256",
+        "sha256":  "dbaf6a7fc66f3f73a3208ab69affdfcac05a8dccceeb03c4f87bd3349fe365b8",
+        "size":  38013
+    },
+    {
+        "path":  "MANIFEST.sha256",
+        "sha256":  "e13cef0190a151b230d029e641ac41685989724f1b77b7b0c9ef04bab99811f3",
+        "size":  7557
+    },
+    {
+        "path":  "package-lock.json",
+        "sha256":  "8a3841b313073234cff19dcf46a1198067c62adcf725673e01cc6814687c45e5",
+        "size":  2504
+    },
+    {
+        "path":  "package.json",
+        "sha256":  "005656646b75e54e066c3ae385a3445a46e4a02f277f4013b4182995792d51c8",
+        "size":  1042
+    },
+    {
+        "path":  "playwright.config.ts",
+        "sha256":  "3aad713e7cc421de37bf410426c179c771d330ad727c55a76fa03660ebb493f2",
+        "size":  2175
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "e8ce443cdebfd94dd4c32dd9dcd770b1dfbbb5cbe091fe06839a89d25b13db77",
+        "size":  7486
+    },
+    {
+        "path":  "serveur.cjs",
+        "sha256":  "f6865e9646347677158355ef3e9aabcd4e79096ab8284da00144f8156a80df3d",
+        "size":  1548
+    },
+    {
+        "path":  "test-plateforme-p0.cjs",
+        "sha256":  "0f3eb82a1250aef38d5bc6d82ca8b631b9e8277673be72e673fb75b70de62e3b",
+        "size":  4373
+    },
+    {
+        "path":  "verify_integrity.ps1",
+        "sha256":  "0987221aa2948e9b5cdcadbb4c4c97c6476b363882130f03935697309b70b64c",
+        "size":  1592
+    },
+    {
+        "path":  "verify_manifest.ps1",
+        "sha256":  "b94d960987e0844f43a52ede0b313dec588fb544bac1f9a89ac28a55be93ceee",
+        "size":  569
+    },
+    {
+        "path":  "verify_manifest_311.ps1",
+        "sha256":  "2cde40014c4cae163c56c71e347a3a6f8f1632a62f840daf72ab18d4469f89ae",
+        "size":  592
+    },
+    {
+        "path":  ".github/workflows/playwright.yml",
+        "sha256":  "b51cb367e18f8a59367d99103c5433934172534d40341e2daaf5efcfa67a0acd",
+        "size":  669
+    },
+    {
+        "path":  ".vscode/settings.json",
+        "sha256":  "b3f38d5469db454a51c0c705ae9160a4e133df1f23c19f7086cce7169a544aa9",
+        "size":  68
+    },
+    {
+        "path":  "docs/ARCHITECTURE_ET_TRANSMISSION.md",
+        "sha256":  "efe22114132fd20c1e039c4126fb3f4101277729fe65f1cca59071169c42690e",
+        "size":  3894
+    },
+    {
+        "path":  "docs/AUDIT_GLOBAL_V261.md",
+        "sha256":  "fedd79e70cb663b6e0733c349c91878c8a7ff1bb78e9592103711bd91d4e41b3",
+        "size":  11263
+    },
+    {
+        "path":  "docs/CATALOGUE_COUVERTURE.json",
+        "sha256":  "ac6371ba8893b1ea030770016047a69ca05c0f0b83c2c9cf656b65f696e9ae37",
+        "size":  103326
+    },
+    {
+        "path":  "docs/CHANGELOG_V3114.md",
+        "sha256":  "a09d2d72afe77fc67fe882966d0a2e4f6cdf1dc65d2e0a0ce4ce982a6307710b",
+        "size":  1496
+    },
+    {
+        "path":  "docs/CHANGELOG_V312.md",
+        "sha256":  "49ad7ec551cad06527c17f32000089320f4723451abd1f671bb3cb8d4bd3d226",
+        "size":  1000
+    },
+    {
+        "path":  "docs/CHANGELOG_V313.md",
+        "sha256":  "f1b7978ccec990ef653d20cd4260e1b584ebe27380d29e9e2d39beee167aed89",
+        "size":  879
+    },
+    {
+        "path":  "docs/CHANGELOG_V317.md",
+        "sha256":  "5dc79202f42111ad9d62df0bf5318492497d2bc7f59be7d1d05dd9a8a09bd531",
+        "size":  2894
+    },
+    {
+        "path":  "docs/CHANGELOG_V318.md",
+        "sha256":  "b9000617645f4f16ac39c682aa2d8dbaaa1ca974d9b1c8743ada38456dfa3146",
+        "size":  3287
+    },
+    {
+        "path":  "docs/CHANGELOG_V319.md",
+        "sha256":  "bd7dc620738d03149ad496ead7eb15989f27361972a798fff4b9dd26211a4d55",
+        "size":  4520
+    },
+    {
+        "path":  "docs/CORRESPONDANCE_GOUVERNANCE_CANONIQUE.md",
+        "sha256":  "688e6aa2d83d66124f23976d8e946fe8366382b8f6cd986b95020a1b3faea025",
+        "size":  7596
+    },
+    {
+        "path":  "docs/COUVERTURE_CONCEPT.md",
+        "sha256":  "793e169b9bc772f4519289f1abade2d340cbb98ef0730c4d584888ae63c46f54",
+        "size":  17333
+    },
+    {
+        "path":  "docs/DOMAINES.json",
+        "sha256":  "6ed4d65df215952e604647c86202ea244100711cb0bc6a38eeedad7cc8bb2eb1",
+        "size":  48681
+    },
+    {
+        "path":  "docs/ETAT_ET_LIMITES.md",
+        "sha256":  "42a10ca770f36059abb474b8525daffef49baae561fbb23ebcf116fceca9926d",
+        "size":  32351
+    },
+    {
+        "path":  "docs/LIVRAISON_V2.md",
+        "sha256":  "e92382c43a0bacea4e1e5a7cbff2516e303399486e12293b8be01b6a1d9b051d",
+        "size":  6907
+    },
+    {
+        "path":  "docs/PARCOURS_INTERVENANTS.md",
+        "sha256":  "0f0e09d1c76ae4f270b8477a4b43aa4ded2d1a0caac9706d2871b2f502f22ded",
+        "size":  4407
+    },
+    {
+        "path":  "docs/PROMPT_KILO_CODE_RECETTE_TOUTS_ROLES_V311.md",
+        "sha256":  "bb55f6abe387151ba210035a926ce7f3db538cfd7bb1eddfccd370c3ca056d8c",
+        "size":  5624
+    },
+    {
+        "path":  "docs/PROMPT_KILO_CODE_RECETTE_V316.md",
+        "sha256":  "70f4d7b0160e42d8ec986ee6b0dcddc1e8410923d90c0edcd6fe4e860cbc72eb",
+        "size":  6955
+    },
+    {
+        "path":  "docs/PROMPT_KILO_CODE_RETEST_PROPRIETAIRE_V312.md",
+        "sha256":  "e60923c851c48103df5f05851ca8c9d01955dcb4b671155c44caad98fb005acf",
+        "size":  2427
+    },
+    {
+        "path":  "docs/RECETTE_SUPER_ADMIN_V313.md",
+        "sha256":  "d1a9bdf4971d687b5196a200008c31eb0d00751a84f8f1b3eb0a89e3a078c9b1",
+        "size":  1815
+    },
+    {
+        "path":  "docs/RECETTE_SUPER_ADMIN_V314.md",
+        "sha256":  "d5eb768f3e3b8b84fdedfcbe1a526c3a3ff11fe7e39460803174cbffe5f23adf",
+        "size":  3727
+    },
+    {
+        "path":  "docs/RECETTE_V316_PREPARATION.md",
+        "sha256":  "98e56f5adaf5a49e7cbec9d7ef99dc33ece24258ca4b369b9da717f8e442ba5e",
+        "size":  1926
+    },
+    {
+        "path":  "docs/SUIVI_V262.md",
+        "sha256":  "20cbf133443e83d6e393dae0d01b0f280efb6c96c07f93e531a3a5ffa9d3b0b5",
+        "size":  11607
+    },
+    {
+        "path":  "docs/SUIVI_V27.md",
+        "sha256":  "b0dffeb72bd04a4eaa48a6c4f92316fd1451666d3820ba6d19c2bb9b6fd0d971",
+        "size":  7520
+    },
+    {
+        "path":  "docs/SUIVI_V271.md",
+        "sha256":  "b54ad5dbf9b625b648755c977a57443f21f54e45619aa78f261c7d282939644c",
+        "size":  9971
+    },
+    {
+        "path":  "docs/SUIVI_V3_PEDAGOGIE.md",
+        "sha256":  "5d0b92c6c143cb7cf428ca2e8564bb2c21411e31558138ce8bb843e6e9710b5a",
+        "size":  4962
+    },
+    {
+        "path":  "docs/SUIVI_V3_PROPRIETAIRE.md",
+        "sha256":  "971fa5f0f8acdd851461df3d432808049ecd351eb5fa8f2285f96e1eb3b3c383",
+        "size":  2745
+    },
+    {
+        "path":  "docs/SUIVI_V3_SECRETARIAT.md",
+        "sha256":  "fbc263db579d3f7f9aae03abf57d9fd8e2a9f06e1f4df1ffbd33b041a01f67ae",
+        "size":  3826
+    },
+    {
+        "path":  "docs/SUIVI_V3_SUPER_ADMIN.md",
+        "sha256":  "53992bc789fe561ead09db37fbbf702bf690f70b2ac25e69e9fc6c3b36efb05b",
+        "size":  9327
+    },
+    {
+        "path":  "docs/audit-global-v315/AUDIT_ARCHITECTURE_V315.md",
+        "sha256":  "b1fc69526ca72859643f5604f1fdbbc4f5839e45a89b0f1ef7f563a15926786e",
+        "size":  11925
+    },
+    {
+        "path":  "docs/audit-global-v315/CARTOGRAPHIE_STOCKAGE_V315.md",
+        "sha256":  "9048c48e1a042bb0cc2cd2e026c43468fe780abcf731f73fce69f2ef0061af7b",
+        "size":  8057
+    },
+    {
+        "path":  "docs/audit-global-v315/CONSOLIDATION_PARENT_ELEVE_FINANCE_V315.md",
+        "sha256":  "bd9137a1583c7f89fd595a7756acb18af91cf33839a5d55ccd6820ff65e060e4",
+        "size":  7999
+    },
+    {
+        "path":  "docs/audit-global-v315/INVENTAIRE_ROLES_V315.md",
+        "sha256":  "7084a09a0a061d2a0c047db1c6ae8ba4c8e8ae097c7472f0a7067464870aae1f",
+        "size":  10632
+    },
+    {
+        "path":  "docs/audit-global-v315/MATRICE_PERMISSIONS_V315.md",
+        "sha256":  "9b23ab492e95936875699242c0e81f7549db5fd028dd1105974e38fb3bbb4932",
+        "size":  14589
+    },
+    {
+        "path":  "docs/audit-global-v315/PLAN_RECETTES_RESTANTES_V315.md",
+        "sha256":  "0a7c317e5358661d8008deb4b3595fc2517b5d3597731b8dfd58a661c2f50d7b",
+        "size":  7634
+    },
+    {
+        "path":  "docs/audit-global-v315/RAPPORT_FIABILITE_QA_V315.md",
+        "sha256":  "8b8c41eb3ebacee598c2a611066f2ea8ef1fbb1bd80a390d4477991f7918a6df",
+        "size":  6357
+    },
+    {
+        "path":  "docs/audit-global-v315/REGISTRE_GLOBAL_ANOMALIES_V315.json",
+        "sha256":  "2964e8f623982a0f4cdc8928da97c594a32df7a2bf68bf3c366f51424b7f4516",
+        "size":  17183
+    },
+    {
+        "path":  "docs/audit-global-v315/REGISTRE_GLOBAL_ANOMALIES_V315.md",
+        "sha256":  "a2be2803836431509ea2e8734841cd06fcbc8f3f95c678790222d39dd00e609b",
+        "size":  9735
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/dg-01-connexion-gestion.png",
+        "sha256":  "8d96317af21727913a626dca82917fe33c17dc1bca1fe4871b269fa92caec125",
+        "size":  224855
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/ele-01-connexion-gestion.png",
+        "sha256":  "fb55f5d3ad16c36e1868a41841cf313f7a762ffce22537e937fa8439763e6814",
+        "size":  151445
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/ens-01-connexion-gestion.png",
+        "sha256":  "d918d6300b22b585b2b26cbfb3cd4fcbea0e76afcd4e68465aa421b4b4cb7911",
+        "size":  126338
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/par-01-connexion-gestion.png",
+        "sha256":  "df7dcff7bd37aa29f9095316c3c4f1023a63622d8b3d51926376e64d642d1f9f",
+        "size":  155153
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/prop-01-connexion.png",
+        "sha256":  "d6c611638f3da15a04360dfadb6ca0e899e2334becb8eb5b4876719fd8c050fb",
+        "size":  82998
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/rapport-recette-e2e.json",
+        "sha256":  "90b28a513215c356ad1446b79ab32eb1e25619c77c0716120452fc9a02584bc3",
+        "size":  11720
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/RAPPORT_RECETTE_E2E_V315.md",
+        "sha256":  "fb83e79cbd4b3c13b949f2c5c9bc079a1b93cc55fca1be64867a48a85b814bb5",
+        "size":  12193
+    },
+    {
+        "path":  "docs/preuves/recette-e2e-v315/sa-01-connexion.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/rapport-recette-eleve-fixed.json",
+        "sha256":  "d4654a7ed6c188c15bfd482c23583278f8a0f72e1c42ba2ff52dfe380b39e171",
+        "size":  38976
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/rapport-recette-eleve.json",
+        "sha256":  "57610b630785a48f75ac07810756a34096227787a484aabc2fb833bd64a64997",
+        "size":  41636
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/RAPPORT_RECETTE_ELEVE_V315.md",
+        "sha256":  "4fdd3417bd592888b9e24aeb3bbf2b5acdb7b70888e793f4fe7da072bc9bf8a4",
+        "size":  18245
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/RECONCILIATION_RECETTE_ELEVE_V315.md",
+        "sha256":  "768608bdb478b6659abdd7aee61ea5e7c2e311f821b0a68b6fd2fd26a67c006e",
+        "size":  5695
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/screenshots/dash-00-dashboard.png",
+        "sha256":  "6c17c8884a784699deb2f4b5ee424aa85d68b6c6f9f0dd7b077e37cc143db3da",
+        "size":  45266
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/screenshots/test-01-portail-eleve.png",
+        "sha256":  "6c17c8884a784699deb2f4b5ee424aa85d68b6c6f9f0dd7b077e37cc143db3da",
+        "size":  45266
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/screenshots/test-02-apres-f5.png",
+        "sha256":  "6932167f21eb8f1edb8165bf1a5ebd9072080c12f40beeb81fa36f26aaa728d5",
+        "size":  45306
+    },
+    {
+        "path":  "docs/preuves/recette-eleve-v315/screenshots/test-03-reconnexion.png",
+        "sha256":  "6c17c8884a784699deb2f4b5ee424aa85d68b6c6f9f0dd7b077e37cc143db3da",
+        "size":  45266
+    },
+    {
+        "path":  "docs/preuves/recette-finance-v315/rapport-recette-finance.json",
+        "sha256":  "8ede13c0d8c8ddf548155b62c9c2be32a09de0085754e7336cbcd65a8c7b98df",
+        "size":  15137
+    },
+    {
+        "path":  "docs/preuves/recette-finance-v315/RAPPORT_RECETTE_FINANCE_V315.md",
+        "sha256":  "29bab7df639221a28059a5ea7ac3cc5365cd456451374434183ad7774ddffa62",
+        "size":  13012
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/DIAGNOSTIC_APPROFONDI_PARENT_V315.md",
+        "sha256":  "d59e013b2639eb85f35b69ea587edcb9cf5cfe4d14be92e85a1f1bca05f42add",
+        "size":  17703
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/rapport-recette-parent.json",
+        "sha256":  "678f754b12d0b0609f30612cdbe3cc7b2948d8ca94518a9b367a7a0919dac5b7",
+        "size":  23952
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/RAPPORT_RECETTE_PARENT_V315.md",
+        "sha256":  "bfc1304763a5ee4b0c8dc692c02258f16f92a7f123f37c50054ba79d308ea825",
+        "size":  13858
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-01-simple.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-02-apres-connexion.png",
+        "sha256":  "ac8d3b8927c2178376e8d9dcb54cd80993b370b1f0b38d617b1bbff9aba829b2",
+        "size":  30433
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-03-apres-f5.png",
+        "sha256":  "ac8d3b8927c2178376e8d9dcb54cd80993b370b1f0b38d617b1bbff9aba829b2",
+        "size":  30433
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-04-non-headless.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-05-chemin-absolu.png",
+        "sha256":  "ac8d3b8927c2178376e8d9dcb54cd80993b370b1f0b38d617b1bbff9aba829b2",
+        "size":  30433
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-a-screenshots/test-06-await-explicite.png",
+        "sha256":  "ac8d3b8927c2178376e8d9dcb54cd80993b370b1f0b38d617b1bbff9aba829b2",
+        "size":  30433
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-d-inventaire/d-gestion-parent.png",
+        "sha256":  "fd4844f89b132e9149bb4668b84f8ac9276264430757048c6ca92ed522b1b815",
+        "size":  155120
+    },
+    {
+        "path":  "docs/preuves/recette-parent-v315/diagnostic-d-inventaire/d-portail-s001.png",
+        "sha256":  "a7380d6bcda9833a1393fb3a193cbcfc5e70af7f843eeffe8349a20f4863f596",
+        "size":  54614
+    },
+    {
+        "path":  "docs/preuves/recette-rattrapage-v315/rapport-recette-rattrapage.json",
+        "sha256":  "ed25177ab154f1c1ef83ca4d22788b0886fa904fa16f0bfdf0c37313baf57f17",
+        "size":  20857
+    },
+    {
+        "path":  "docs/preuves/recette-rattrapage-v315/RAPPORT_RATTRAPAGE_V315.md",
+        "sha256":  "693869459cb67f65519ed3b2ed137d71db3bd5dd0bb7c95cc1890b8b9a962436",
+        "size":  15571
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/01-connexion-enseignant.png",
+        "sha256":  "406d83229b2bce3dbb07fa6c2f5ce6b89b7fb64459cb9b998f96c23616d4c7c5",
+        "size":  31294
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/02-gestion-enseignant.png",
+        "sha256":  "d918d6300b22b585b2b26cbfb3cd4fcbea0e76afcd4e68465aa421b4b4cb7911",
+        "size":  126338
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/03-appel-retards-ouvert.png",
+        "sha256":  "82700e34c46ac765f3e33cbae1a16d5806e2ae4717d4be65b2fdc15981448fde",
+        "size":  55256
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/04-formulaire-appel.png",
+        "sha256":  "b0767e1f1208d60271e0901beab81e72def02ad23097c857b13070199c1659d0",
+        "size":  60792
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/05-apres-enregistrement-appel.png",
+        "sha256":  "b174669a7652a01d62b98e79952307bf596c9c198b0532c8621516779afed12d",
+        "size":  65494
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/06-cahier-devoirs-ouvert.png",
+        "sha256":  "34b7e11a921d39a29a79348bba8ad6218b09c3cbe05f40f4a7582f0149205bf7",
+        "size":  55889
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/07-formulaire-devoir.png",
+        "sha256":  "0578dd2d0508112ad3176d94e4f9d8df21134646bf67e063ece0f66404372112",
+        "size":  62073
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/08-apres-creation-devoir.png",
+        "sha256":  "4d7f14246d87394ffa83cc266a1cb27acb375d656bfba8270c657bc03bbdc10a",
+        "size":  68859
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/09-apres-publication-devoir.png",
+        "sha256":  "a7ec3044512df776b4503b7a36392e5a992702dfa1da5e305d5ea66495a2d0c8",
+        "size":  67784
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/10-apres-reload.png",
+        "sha256":  "92baf0346e9b2436586d06c2b5c2700ea1665977e8ee6d760d5466f1f01fc608",
+        "size":  126348
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/11-appel-persistance.png",
+        "sha256":  "dacd5a0df1cf08ef35f5b1db9e39dfdfcfa81e843b4117f68537135d81d51930",
+        "size":  63780
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/12-devoir-persistance.png",
+        "sha256":  "095d64614d95cc81a2ff9d609e0f09a165345edefa53ecea4f23d5b455cb2d05",
+        "size":  66044
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs/rapport-retest-enseignant.json",
+        "sha256":  "db8840a983a795bca7b086b9f185ab617ced496e355be80421cdb2737b6ef3ff",
+        "size":  7825
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/01-appel-avant-saisie.png",
+        "sha256":  "82700e34c46ac765f3e33cbae1a16d5806e2ae4717d4be65b2fdc15981448fde",
+        "size":  55256
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/02-apres-saisie-appel.png",
+        "sha256":  "53120fdf673954e122a93466564b2889f2ea5c40dcd85a3e9bc5f66ed4bbf6b2",
+        "size":  66052
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/03-storage-avant-f5.png",
+        "sha256":  "53120fdf673954e122a93466564b2889f2ea5c40dcd85a3e9bc5f66ed4bbf6b2",
+        "size":  66052
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/04-apres-f5-appel.png",
+        "sha256":  "f1906c39bbff5cb3d3da8d01b4893a058295b54f88f178ed2d9f814f3b46ea1c",
+        "size":  64330
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/rapport-diagnostic-appel.json",
+        "sha256":  "07d5f13dd31909e1f2703325f5f16e057a92f30982ba5d789c30bfdfb2576ec8",
+        "size":  5597
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/rapport-diagnostic-sequence.json",
+        "sha256":  "6d378c35b76303ef88b2179121055e836f7e0aa618108a349a9225065cbf3aa1",
+        "size":  6545
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-00-appel-avant-operations.png",
+        "sha256":  "82700e34c46ac765f3e33cbae1a16d5806e2ae4717d4be65b2fdc15981448fde",
+        "size":  55256
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-01-appel-cree.png",
+        "sha256":  "f2d809e66160fc57492b842a18409f37a52b747d9c4b2a9fb9ac9936c9cb8147",
+        "size":  66487
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-02-devoir-brouillon.png",
+        "sha256":  "b0ddfb6defd37e1abc33d7d25fc6f55f82f2d8d1352dd0e8c6e9ab9d716403ae",
+        "size":  69345
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-03-devoir-publie.png",
+        "sha256":  "13c135e05c46ffb8596814431b09a8df3e826fce6bb9935375abd20787dcc1c3",
+        "size":  68175
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-04-apres-f5-appel.png",
+        "sha256":  "92baf0346e9b2436586d06c2b5c2700ea1665977e8ee6d760d5466f1f01fc608",
+        "size":  126348
+    },
+    {
+        "path":  "docs/preuves/retest-v315-enseignant-appel-devoirs-diagnostic/sequence-05-apres-f5-devoir.png",
+        "sha256":  "e94b4648357a42da08558fa013341aafc4c77a4d1be8e647c8e2d2ee34206ba2",
+        "size":  66464
+    },
+    {
+        "path":  "docs/recette-e2e-v315/ETAT_RECETTE_E2E.md",
+        "sha256":  "7a66acc02912d00acbf5d55a19b3a8bd5582f3bc4b23aa6606c926886a27484f",
+        "size":  19538
+    },
+    {
+        "path":  "docs/recette-e2e-v315/REGISTRE_GLOBAL_ANOMALIES.json",
+        "sha256":  "6ce140d325acc6af7e52de227972e5fac265811365c68e134d0f47fc12dd4775",
+        "size":  77921
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/rapport-bloc-00.json",
+        "sha256":  "b54439cb38fa583f5e9d59d0ca857ae54a922935b2de3f5a12b28793db2cd7ff",
+        "size":  6344
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/RAPPORT_BLOC_00.md",
+        "sha256":  "7c8d332032dc984a341640471ce60193f1d292a51b3d7d2bae7624251f343e1e",
+        "size":  3651
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-00-nom.png",
+        "sha256":  "2014166417a4a734413169aefeb71f89a8d5fd3693dc3fabddbc46f826b42716",
+        "size":  5472
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-00-version.png",
+        "sha256":  "2014166417a4a734413169aefeb71f89a8d5fd3693dc3fabddbc46f826b42716",
+        "size":  5472
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-01-page-accueil.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-02-apres-f5.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-03-url.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/recette-e2e-v315/00-preparation/screenshots/B00-04-connexion.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-01-connexion-superadmin.png",
+        "sha256":  "b51ac2092d3dc9afb843f10d20770e6685b3acf30d99d4f38ec9f9529accfd25",
+        "size":  107398
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-02-dashboard-superadmin.png",
+        "sha256":  "b51ac2092d3dc9afb843f10d20770e6685b3acf30d99d4f38ec9f9529accfd25",
+        "size":  107398
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-04-creation-ecole.png",
+        "sha256":  "2ef87c353c792cca0c00b2de48280c8aeed6624aacfe5e7d6a6351560390b58f",
+        "size":  145426
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-06-offres-saas.png",
+        "sha256":  "b972cb914b47200a7e99d758b10f0bd1c3febe76e260e2c11795f214b468e9b2",
+        "size":  79899
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-07-facturation-saas.png",
+        "sha256":  "ef6493b75a05bdb24dff91707a5b7986386f46b0fecc45b2a00ea8ed25900771",
+        "size":  22172
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-11-creation-proprietaire.png",
+        "sha256":  "905dce9a6245a3738a7138d5c2c4031768073993481692e7ae4653ebafc18343",
+        "size":  124581
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01B-04-persistance-avant.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01B-05-persistance-apres.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01B-06-nettoyage.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/COMPARAISON_COMPTES.md",
+        "sha256":  "ec9a26db5713d3b8dd3e68af1c9511a049627edcd2f3a6fe16e0b5f64666f460",
+        "size":  6859
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/INVENTAIRE_PREUVES.json",
+        "sha256":  "7ee7bf32f13e149d99b99432b34c692a6751606f8b2adcb8e39eff9e8d346593",
+        "size":  6059
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/rapport-diagnostic-auth.json",
+        "sha256":  "db25501f30f6e95d3e2f255c2152dca97a815098fd082e67377fe87074138ff6",
+        "size":  6488
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/RAPPORT_DIAGNOSTIC_AUTH_PROPRIETAIRE.md",
+        "sha256":  "8c45f9c714248092496f60605267076b5c67bbfdbf81d96b126060245d7cfeb7",
+        "size":  11292
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/TRACE_AUTHENTIFICATION.md",
+        "sha256":  "2f90ea98687879558535be7aab87c03a4fa398bbf4185c98d49f6a659ae8cb87",
+        "size":  13250
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-diagnostic-auth-final/VERIFICATION_INTEGRITE_SOURCES.md",
+        "sha256":  "d524947b7981d45b1990950585f2c657489bd85128e0ca9efd7d4653d40a52ae",
+        "size":  4512
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-A-RAPPORT.md",
+        "sha256":  "512d97b6426f74acbf7c89b0fa2b847877cf86cb200db6440008ee08ecac89bf",
+        "size":  6002
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B-RAPPORT.md",
+        "sha256":  "61eeeda134b6d886dc603891ef33650482fe895634650a79849bab518def969b",
+        "size":  5195
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-C-RAPPORT.md",
+        "sha256":  "b1e08395a94bdccc32f16c65a634812895fe8b051718d7b08363a53761eea442",
+        "size":  4840
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D-RAPPORT.md",
+        "sha256":  "cc1533aad4db23760af1cd45fca4f37a1df1326e2fb58457379f90f1197b831b",
+        "size":  15833
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-BIS-ETUDE-CORRECTION.md",
+        "sha256":  "198adb50ea64821d72087bda981b95b669c74c8de10dff4d426e19c47c19bb8d",
+        "size":  24005
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-BIS-VALIDATION-TECHNIQUE.md",
+        "sha256":  "47bb1565fea47270baf9733e313cbb6e51ccd25684e55e2adf2ebef493db2092",
+        "size":  21733
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-RAPPORT.md",
+        "sha256":  "2e8a2b714f4738703bed3444c18d9220e255df1b6f63d59a65ec32546d3cdf38",
+        "size":  18335
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-BIS-RAPPORT.md",
+        "sha256":  "6288af4ade61df2482de56e0d926f86c002f6087e5baac1a07ddf32daf2e9a5b",
+        "size":  10284
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-RAPPORT.md",
+        "sha256":  "465288a7cbf4d1fddd094b53cc2ef5300a6552a5ac23728ca5af1788208d483b",
+        "size":  17522
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F-RAPPORT.md",
+        "sha256":  "96636b4fe6c130433faf7b7e2acfe1fe3e17be8ecfe02f51f7ccc425a04d0b5b",
+        "size":  13208
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G-RAPPORT.md",
+        "sha256":  "6432da0e37df5d6cf396678363ac47196361948d45fc8846d09dae7d0f66bf3a",
+        "size":  16082
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H-RAPPORT.md",
+        "sha256":  "5238140d2d301b94ad3e9d275b20bb83ba4054c59fddbe3d2466082f9556a033",
+        "size":  15454
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-ETAT-ECOLE-E2E.json",
+        "sha256":  "c21616054062853857865493385dcff9de86b5b2352311652bc64bbc15bf5959",
+        "size":  5261
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-MATRICE-FONCTIONNELLE-SUPER-ADMIN.md",
+        "sha256":  "2909da07fc2077c767fd9fbc1c53596035fa82ab0abf0138955e3d62834ca267",
+        "size":  10951
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-RAPPORT-FINAL-SUPER-ADMIN.md",
+        "sha256":  "a79f8e628bb36054281781588ab042e23909b74ce300d13a760597db6601105d",
+        "size":  39696
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-REGISTRE-ANOMALIES.json",
+        "sha256":  "6a965129eaeefc09fa4d81d85b8983e5583d4ffc535c3fcdf5a0c08e604d2620",
+        "size":  37210
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-REGISTRE-ANOMALIES.md",
+        "sha256":  "70fe366fd974774806cf83b58a04b0d1ccbf35c035c47c1b00305da0640e40a5",
+        "size":  11040
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-I-RESULTATS-CONSOLIDES.json",
+        "sha256":  "0e3d2004f0e4fb7677e659fc2ccd6fce75801c34797675683e9c81dede84b4bc",
+        "size":  6113
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/01-accueil.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/01-initial-localstorage.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/01-login-superadmin.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/01-superadmin-login.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/02-dashboard-superadmin.png",
+        "sha256":  "cfcb26784f4b839e74952907dff2b319033aa6678fae4d30c288a7978f4440c4",
+        "size":  104629
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/02-gestion-enseignant.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/apres-f5.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-B/screenshots/final-state.png",
+        "sha256":  "cfcb26784f4b839e74952907dff2b319033aa6678fae4d30c288a7978f4440c4",
+        "size":  104629
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/01-superadmin-login.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/02-dashboard-plateforme.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/02-ecole-detail.png",
+        "sha256":  "aee69480edbbb90f81d67812a88573c247ac1d693492a98c22213a4073230150",
+        "size":  7171
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/03-comptes-invitations.png",
+        "sha256":  "e07d7cb97c70516a69edc57bf4e1714bd37499a6af911baf8e3e688e88e7e834",
+        "size":  113367
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/04-create-form.png",
+        "sha256":  "ccbde5dfdab160227bbd8b59994a659342a33fdeaeab38e31637c00621a647c3",
+        "size":  122949
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/05-owner-created.png",
+        "sha256":  "8a9e7bbfdf0bea07fc486fca4a0f086658c32b16bc2c612151fcffd6b76a35f5",
+        "size":  129607
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/07-apres-f5.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/08-apres-f5.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-D/screenshots/final-state.png",
+        "sha256":  "ac809109ceacd1e6dc8cf60b03af0f7c4b74ab262b8b7927b2974a77ed91efc2",
+        "size":  108769
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/01-after-logout.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/01-login-result.png",
+        "sha256":  "c24368649b37d9d7e42042b2bc45b277bd0b1a770cfb6f50b9b5cd295f928527",
+        "size":  25898
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/02-direct-access.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/02-login-page.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/03-filled-form.png",
+        "sha256":  "05043309a57e710231fb9cd021d9e9c6b0cd495c40c71192392b3a703ed6958f",
+        "size":  46094
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/03-mes-espaces.png",
+        "sha256":  "c24368649b37d9d7e42042b2bc45b277bd0b1a770cfb6f50b9b5cd295f928527",
+        "size":  25898
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/04-after-login.png",
+        "sha256":  "c24368649b37d9d7e42042b2bc45b277bd0b1a770cfb6f50b9b5cd295f928527",
+        "size":  25898
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/04-apres-f5.png",
+        "sha256":  "c24368649b37d9d7e42042b2bc45b277bd0b1a770cfb6f50b9b5cd295f928527",
+        "size":  25898
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/05-dashboard-proprietaire.png",
+        "sha256":  "aee69480edbbb90f81d67812a88573c247ac1d693492a98c22213a4073230150",
+        "size":  7171
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/05-isolation-test.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/06-apres-f5.png",
+        "sha256":  "aee69480edbbb90f81d67812a88573c247ac1d693492a98c22213a4073230150",
+        "size":  7171
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E/screenshots/final-state.png",
+        "sha256":  "f2384e1af483002b84dde6603b05dcb9b44b88360103ad550163bc55b67784a6",
+        "size":  265764
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/01-E-TER-RESULTATS.json",
+        "sha256":  "5d42b71c7f7b447a5843166c049d1ae29179786228fb1a76ddfd0957f50f8bac",
+        "size":  7584
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/01-login.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/03-dashboard.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/05-mes-espaces.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/06-isolation-s001.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/13-superadmin.png",
+        "sha256":  "57daed6ab6b35275d1e2b45860f07185ad92b5000c110fa01410cf2bbc997048",
+        "size":  297819
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER/screenshots/final-state.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-BIS/01-E-TER-BIS-RESULTATS.json",
+        "sha256":  "c1d4e2fa8f41b3c5f11c2dde6809604e098ac5fc9e41739cfd005afabb73ade8",
+        "size":  7212
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-BIS/screenshots/1a-fatima-login.png",
+        "sha256":  "35d6da3507d305607a4e389873b54c2970dbfab46d8440f5a5b6218ddd518823",
+        "size":  31933
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-BIS/screenshots/1e-fatima-dashboard.png",
+        "sha256":  "aa415b5c2ce95bfb31dc1cabba9078bfe89a844ea8aaf4ddef96f9b7b1cf5ab9",
+        "size":  85879
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-E-TER-BIS/screenshots/final-state.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/01-F-RESULTATS.json",
+        "sha256":  "b7bc5bfbc26086ef01435a6dda87c2b4b34974556a80734ee33dba143bc618fc",
+        "size":  6144
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/03-login.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/05-dashboard.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/06-mes-espaces.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/08-apres-f5.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/14-reconnexion.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/15-dashboard-relance.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-F/screenshots/final-state.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G/01-G-RESULTATS.json",
+        "sha256":  "778027381db39edfcb7e88f89270edd48ca3f835fa096784aa173c97637465c4",
+        "size":  8029
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G/screenshots/01-superadmin-login.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G/screenshots/02-plateforme-dashboard.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G/screenshots/04-offres-abonnements.png",
+        "sha256":  "b06e452db65f82bb6becb7bd2b7f38c184d18b0d7d3eb63dd68b647d5f7a4358",
+        "size":  80060
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-G/screenshots/final-state.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/01-H-RESULTATS.json",
+        "sha256":  "8721a1c244b9d847bacb30f3b201cb07ed58a56f1888c6da375ed0f6c037f82d",
+        "size":  7852
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/screenshots/B1-superadmin-facturation.png",
+        "sha256":  "7f94acca53fa2fb08ba50e4088f84f7afe4ed7cba436b4911e1d31fbc4639d18",
+        "size":  22488
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/screenshots/B2-billing-facturation.png",
+        "sha256":  "bcef72c0020aec84f09f8d63618dc48c171c129489526694db34a53db57157d7",
+        "size":  42997
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/screenshots/B3-owner-facturation.png",
+        "sha256":  "d4009904034b2fc412d0c2a259b0e807d63ad41bde5d1c0e520ac5446885678f",
+        "size":  22555
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/screenshots/C0-facturation-dashboard.png",
+        "sha256":  "bcef72c0020aec84f09f8d63618dc48c171c129489526694db34a53db57157d7",
+        "size":  42997
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-micro-missions/01-H/screenshots/final-state.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/rapport-bloc-01.json",
+        "sha256":  "94ada48f6de81f6690cd6334c69c8ddf3d1da43d2a82fe988a4adb3300ac4c91",
+        "size":  11838
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/RAPPORT_DETAILLE_BLOC_01.md",
+        "sha256":  "66696184f6a8cb006234a6c7b64d8e6a5014a109fe734de2607673b4220ece5e",
+        "size":  5290
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/rapport-bloc-01b-diagnostic-auth.json",
+        "sha256":  "8e0c1cf7ca9bd4441ad658ab113760256cdb04648244f7dcb5111d2007b2a0e1",
+        "size":  3544
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/RAPPORT_DIAGNOSTIC_AUTHENTIFICATION_PROPRIETAIRE.md",
+        "sha256":  "0f9ef8e7a48d84a6150dd0d60539446145fdc9ff6f71a5e161762fc1fcb2e237",
+        "size":  1919
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/screenshots/B01-12-connexion-proprietaire.png",
+        "sha256":  "b3e6851456906cc7229ae7f01134adb1f2c37c0dd4cd55c1b89fa27d990aa7e0",
+        "size":  47450
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/screenshots/B01B-01-connexion-superadmin.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/screenshots/B01B-02-stockage-proprietaire.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/01-bis-diagnostic/screenshots/B01B-04-ecole.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-01-connexion-superadmin.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-02-dashboard-superadmin.png",
+        "sha256":  "1db2bb1c9de5a5ad5f8abe8b88bf6dad233056b5e766a15b2cd83220f5bcf32f",
+        "size":  103160
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-04-creation-ecole.png",
+        "sha256":  "2bf8fc9a4b9b8d6deacf4db321320d8b180c859519c2bcb9506eabe53d4a68e1",
+        "size":  111762
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-06-offres-saas.png",
+        "sha256":  "b972cb914b47200a7e99d758b10f0bd1c3febe76e260e2c11795f214b468e9b2",
+        "size":  79899
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-07-facturation-saas.png",
+        "sha256":  "ef6493b75a05bdb24dff91707a5b7986386f46b0fecc45b2a00ea8ed25900771",
+        "size":  22172
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-11-creation-proprietaire.png",
+        "sha256":  "1a724bc097e6de9c71a85af2e3c4a8d16a7ef37e5589d99a93dd0d21451021bd",
+        "size":  124589
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-12-connexion-proprietaire.png",
+        "sha256":  "b3e6851456906cc7229ae7f01134adb1f2c37c0dd4cd55c1b89fa27d990aa7e0",
+        "size":  47450
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-16-support-saas.png",
+        "sha256":  "3d00cfa1d0804029bc13d96dffef88640592a2e4b27da19aecef110f4638e0e9",
+        "size":  42294
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-17-journal-audit.png",
+        "sha256":  "4c5bde0b070300dd5fa926325b75399c5c34bfd5d92339d56b85d39c052ed898",
+        "size":  356746
+    },
+    {
+        "path":  "docs/recette-e2e-v315/01-super-admin/screenshots/B01-18-persistance.png",
+        "sha256":  "4c5bde0b070300dd5fa926325b75399c5c34bfd5d92339d56b85d39c052ed898",
+        "size":  356746
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A-INVENTAIRE-FONCTIONNEL.md",
+        "sha256":  "37adeb0bc5e5a60bd3e777c7807921f52406a275a96fbf05c7c3cbcb3bfe8e35",
+        "size":  10492
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A-RAPPORT.md",
+        "sha256":  "b0fa63b8aebbfb1eb7cd413140d3289cae3caa0516343acb5c56de6c4da1e3af",
+        "size":  20139
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B-RAPPORT.md",
+        "sha256":  "497387964d4d098d32ad412ebfbc3b0ea7558dbcf1671995bf5339a505820081",
+        "size":  18346
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-C-RAPPORT.md",
+        "sha256":  "dad7ea146d47ad706889b87173432d311e1b09761a7d017e494d032294ae2e51",
+        "size":  16183
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-D-RAPPORT.md",
+        "sha256":  "331dff0769408384911d65f87087c7dbe54d11bb465b2f079c56e5acc8358603",
+        "size":  25771
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS-DIAGNOSTIC.md",
+        "sha256":  "e5f47aab6a6e15da4111cf82c73cae69737ef1c928b8535ab9fc5352be2c4ae3",
+        "size":  16495
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-RAPPORT.md",
+        "sha256":  "b8ba61e2d4f56d2820c0747c879fd5e3938a77f6c65de44b05b08312839131f3",
+        "size":  27346
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-TER-VALIDATION-TECHNIQUE.md",
+        "sha256":  "806f0a6b9d40908e60f27a81822dba3a1e531c2d8afcf41619d90f18d52cd4b9",
+        "size":  19726
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS-RAPPORT.md",
+        "sha256":  "61860a5cfff79233737c0d8dc877e56044bf6c16807b397418d8810597c200e6",
+        "size":  13939
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-RAPPORT.md",
+        "sha256":  "78676254aa38144b88b5312884f692fc9d7153483e999ade522cad7368ad17ba",
+        "size":  17011
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/02-A-RESULTATS.json",
+        "sha256":  "556dace8a80ebc5a73238ed245dcd9d9fea90fc23c3bcbd534f15a5d12e30e46",
+        "size":  11382
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/02-A-02-deconnexion.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/02-A-03-login.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/02-A-05-dashboard.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/02-A-08-menus.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/02-A-24-apres-f5.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-A/screenshots/final-state.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/02-B-FICHE-ETABLISSEMENT.json",
+        "sha256":  "18e8f0a7cfa86191852ff21f862bb3d60feb4621e028761012e433b18736df47",
+        "size":  1805
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/02-B-RESULTATS.json",
+        "sha256":  "e87f65a31e0a2bc55c36071a750d3a767f893c68c3790a9ddada710f0b728abb",
+        "size":  13172
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/screenshots/02-B-24-after-reload.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/screenshots/02-B-25-apres-f5.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/screenshots/02-B-config-page.png",
+        "sha256":  "4d544938cbffe309491361e13270cf58af470e1ee605cb13d60f7ab4bc0e9f34",
+        "size":  83941
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-B/screenshots/final-state.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-C/02-C-IDENTITE-VISUELLE.json",
+        "sha256":  "021c09378e3584c60342333f55fefb523baa7dbfc3de6589df0777176eee3efc",
+        "size":  240
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-C/02-C-RESULTATS.json",
+        "sha256":  "0114efc6cb25a1b3e0f57e47728e57df80a256eb58db24eb92bb1d50655a6fef",
+        "size":  6170
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-C/screenshots/final-state.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-D/02-D-PARAMETRES-ECOLE.json",
+        "sha256":  "c88e97b7a0915e1d3e9f0281a777c81760e947f617505772f059203328267158",
+        "size":  1111
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-D/02-D-RESULTATS.json",
+        "sha256":  "479fa2e5dbe6f70831faaa446ef7e1f3125c1a77da35a183f6b12afa48cfc391",
+        "size":  12607
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-D/screenshots/final-state.png",
+        "sha256":  "74c53ef25f61af1cd70899dc472c5e2e97e1ca07e08b5991c97786db16bea5f7",
+        "size":  29984
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E/02-E-GOUVERNANCE.json",
+        "sha256":  "dbe4f83f1c95a5b0543746a7cd81bfcbc124c40568d63c8f3ba958dca4a46e05",
+        "size":  101459
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E/02-E-RESULTATS.json",
+        "sha256":  "ba70b82e40cdf34cd99eb81479055d927d8ef382b23cef4184783c4425c1e367",
+        "size":  24300
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E/screenshots/final-state.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/02-E-BIS-RESULTATS.json",
+        "sha256":  "4ddcd1f3771b55a1b1744c5ba521fabbd555bc5a363df2f2c8b1980c8372b30f",
+        "size":  8570
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/screenshots/A4-avant-creation.png",
+        "sha256":  "44e23acf22c01759b973e904a36ce615bdd0c9dc1143724f3fc100462ca2f628",
+        "size":  104743
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/screenshots/A6-formulaire-champs.png",
+        "sha256":  "41425d89dbfdd5fcb86a5e26120794e5259fc5963749a005193936d591572848",
+        "size":  132003
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/screenshots/A7-formulaire-rempli.png",
+        "sha256":  "b902b5b8dffe7b94acf9de8365b6e4dae0406625656ca6cfc33109f06c147cda",
+        "size":  135158
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/screenshots/A9-apres-creation.png",
+        "sha256":  "c69991efc0419d6e25ad65f2c5de3f6c7801bdb77affeb08b9a47b67ae5d31bf",
+        "size":  113413
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-E-BIS/screenshots/final-state.png",
+        "sha256":  "9ad42529184d42b28da50b781f886af1b79850bcd0ca16bed263db3d5d5fcc63",
+        "size":  23839
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/02-F-DIRECTEUR-GENERAL.json",
+        "sha256":  "721aeae5b2661419f98a20a7739007c86f9a03eb6e83ae2c89366344fff08a56",
+        "size":  969
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/02-F-RESULTATS.json",
+        "sha256":  "61707c82c870dbc3877f9e14befbc9a34bf3814abf1a3cb8b175cf9e92927816",
+        "size":  19851
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/screenshots/F11-formulaire-ouvert.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/screenshots/F24-organigramme.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/screenshots/F43-dg-dashboard.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F/screenshots/final-state.png",
+        "sha256":  "241acfed1e172e7843e328292e273b08f2a2e718ad283c53ad40fffa2037cd83",
+        "size":  47833
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/02-F-BIS-RESULTATS.json",
+        "sha256":  "6f1be2fb4804e3b32b7fad1387d64c32675afbe014d6a25c84104d3f1a85dbe5",
+        "size":  11423
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B2-avant-creation.png",
+        "sha256":  "c69991efc0419d6e25ad65f2c5de3f6c7801bdb77affeb08b9a47b67ae5d31bf",
+        "size":  113413
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B3-modal-ouvert.png",
+        "sha256":  "5d162dfc8381073b8780e4a6b39e6b394a8973b2d848c783c8778fc81317340d",
+        "size":  140133
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B4-formulaire-champs.png",
+        "sha256":  "b2c8180017ac422a52657d4a28dd2fc343c351fe84f76e9256bf283a2f1a27d3",
+        "size":  140979
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B5-formulaire-rempli.png",
+        "sha256":  "e2a65cbb51d5ba6c6749a76c95fca8eb01917013c2283c1043fa6fcf3390eb18",
+        "size":  142848
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B6-apres-enregistrement.png",
+        "sha256":  "ee3190282b9a732946677b96d962140601e3eda724a977147776bafc6012d758",
+        "size":  120041
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/B7-liste-apres.png",
+        "sha256":  "1fe70e1bd028ecac026e388c24e34df4d444ca80a685a7428337199568cda8af",
+        "size":  120410
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/C1-dashboard.png",
+        "sha256":  "ee3190282b9a732946677b96d962140601e3eda724a977147776bafc6012d758",
+        "size":  120041
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/C4-organigramme.png",
+        "sha256":  "cf27267e61c1301fda1115f839b731213d603f25dc6bc633a0cf9d9ad4438c95",
+        "size":  71690
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/D2-plateforme.png",
+        "sha256":  "57daed6ab6b35275d1e2b45860f07185ad92b5000c110fa01410cf2bbc997048",
+        "size":  297819
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/D3-comptes.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/D4-modal-ajout-user.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/D5-formulaire-user-champs.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/D7-apres-creation-user.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-BIS/screenshots/final-state.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/02-F-TER-RESULTATS.json",
+        "sha256":  "95e75b09d3a4878092fbaa868ea1eec531e11572ecc2f4b6c82fa8bde5ba3b0f",
+        "size":  6315
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/final-state.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O1-1-dashboard.png",
+        "sha256":  "0b710d6278959ba7d21bb0dbb33719f1ba841f523dd524977a96cd70f507fb28",
+        "size":  236884
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O1-2-modal.png",
+        "sha256":  "f2384e1af483002b84dde6603b05dcb9b44b88360103ad550163bc55b67784a6",
+        "size":  265764
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O1-4-apres-nomination.png",
+        "sha256":  "f2384e1af483002b84dde6603b05dcb9b44b88360103ad550163bc55b67784a6",
+        "size":  265764
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O1-6-organigramme.png",
+        "sha256":  "f2384e1af483002b84dde6603b05dcb9b44b88360103ad550163bc55b67784a6",
+        "size":  265764
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-2-home.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-4-plateforme.png",
+        "sha256":  "57daed6ab6b35275d1e2b45860f07185ad92b5000c110fa01410cf2bbc997048",
+        "size":  297819
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-5-comptes.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-6-modal-ajout.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-7-formulaire-user.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/02-proprietaire/02-F-TER/screenshots/O2-9-apres-creation.png",
+        "sha256":  "2fae69fd340e6a803c581b3cb8759e2a023aa175626489c8867d3b8c1124c87a",
+        "size":  301640
+    },
+    {
+        "path":  "docs/recette-e2e-v315/suivi/CONTEXTE_REPRISE.json",
+        "sha256":  "fa5c97f6fe5f54fd67de64e4973ea4356bba391971a827c8f996090c39f6e7f0",
+        "size":  20885
+    },
+    {
+        "path":  "e2e/example.spec.ts",
+        "sha256":  "a3cbab846a58843b6350e2cc96801b4b6c41e86880451a68c9a01b149708a042",
+        "size":  583
+    },
+    {
+        "path":  "e2e/test-1.spec.ts",
+        "sha256":  "27d73e008bf1c6ad75a99cab28cca87920065a5637c075a54a48d10113b5dc75",
+        "size":  384
+    },
+    {
+        "path":  "public/favicon.ico",
+        "sha256":  "1b01b39833ffcc932dbe558901117a22ea55f8fae2678cc16ad6074fe1234b57",
+        "size":  1903
+    },
+    {
+        "path":  "public/index.html",
+        "sha256":  "3450cf1dc5991109248dcef001d0f6d63931cdd122632a6b6a63916fd3f2755e",
+        "size":  1149
+    },
+    {
+        "path":  "public/css/gestion.css",
+        "sha256":  "4b18ab4bdd73fbf33228fb00c61743e437a7e08e09c71a4b984a847b39762255",
+        "size":  4975
+    },
+    {
+        "path":  "public/css/sms.css",
+        "sha256":  "234c4010d8bb4ab181b3b95667fadff2e95e24c24bd2c6fb56e5291523183bc2",
+        "size":  3534
+    },
+    {
+        "path":  "public/js/echanges-xlsx.js",
+        "sha256":  "09c460a71ada16a5d425d68e4d9dfcb6bc709f39be50ab841c5902eeee54c8e3",
+        "size":  42555
+    },
+    {
+        "path":  "public/js/espaces.js",
+        "sha256":  "d0c4f440e5de5598b35b21b982cd8be6cd8e8907b606b52c5fdf0c8b8ef2dcf9",
+        "size":  123399
+    },
+    {
+        "path":  "public/js/gestion-complement.js",
+        "sha256":  "9160623f8d0a7b866d88972c894c10e1a52ddc9a3b291ea49f8df230589c69e1",
+        "size":  24720
+    },
+    {
+        "path":  "public/js/gestion-excel.js",
+        "sha256":  "bfa21eee920ba1af3fb2eec427f20a15f145f4026c7fa10eae24bccd310c4ed2",
+        "size":  7903
+    },
+    {
+        "path":  "public/js/gestion-restauration.js",
+        "sha256":  "c250c4d8968c62571012d73a435d4d057f8b09396b45ca1d8506652af99a98a1",
+        "size":  5392
+    },
+    {
+        "path":  "public/js/gestion-ui.js",
+        "sha256":  "291e2a3d23c67059607750f848afd175051b6003b8f311b31175b48597a7fd54",
+        "size":  30691
+    },
+    {
+        "path":  "public/js/gestion.js",
+        "sha256":  "7947e53888fd0d1d2f299451e43696cdf4b6cd20645dcb62f20be92a8eadd14f",
+        "size":  48025
+    },
+    {
+        "path":  "public/js/langues.js",
+        "sha256":  "807fc0866f1945f8aa9a60134b1dc37da02bbe8dfebf9befa0684b0033a6ead8",
+        "size":  69918
+    },
+    {
+        "path":  "public/js/pilotage.js",
+        "sha256":  "df2f582dcd848f4c94336562fc8a1d5b1f4cca0a625fddebb2d57aef7c19d0ad",
+        "size":  4038
+    },
+    {
+        "path":  "public/js/plateforme-donnees.js",
+        "sha256":  "092c9cd2a0761c3e75a9821738222cfe0ae862628cb05ba45adf99395eda747c",
+        "size":  5190
+    },
+    {
+        "path":  "public/js/scolarite.js",
+        "sha256":  "d0ec31765d36cb28001ac29cd13e2ce78fa19f944f466d30374e27e18285675d",
+        "size":  182148
+    },
+    {
+        "path":  "public/js/sms.js",
+        "sha256":  "8b335d8946fbb9124ce2bfa390cbf80e8052e29df907243358ce489e957c510d",
+        "size":  91235
+    },
+    {
+        "path":  "public/js/sms.js.backup",
+        "sha256":  "6dbba9e6cbe8a8dccdbc0275d0aaa8d2fa946eaf61892b8e8814fc742880ff8a",
+        "size":  91225
+    },
+    {
+        "path":  "public/js/year-guard.js",
+        "sha256":  "ac586207307ef56eea84a52a687bc420a720a6598b0a6110be374eef2376bbaf",
+        "size":  810
+    },
+    {
+        "path":  "public/js/vendor/fflate.umd.min.js",
+        "sha256":  "462ef8041fc970e3615a20a9dd2b2e3047a073b2da729ef4f02b634bba8b7b83",
+        "size":  33044
+    },
+    {
+        "path":  "public/js/vendor/LICENSES.txt",
+        "sha256":  "48b6980703175a4f92ce7b118bc611c10b874e3f0c5d30a8647779c9e030d17a",
+        "size":  3574
+    },
+    {
+        "path":  "public/js/vendor/MANIFEST.json",
+        "sha256":  "7fce613bd1a7decdbc76eed7a20ddebc9a295fff89549994915f9f0ba8ad7ee4",
+        "size":  1118
+    },
+    {
+        "path":  "public/js/vendor/read-excel-file.min.js",
+        "sha256":  "ae1c9e5aa654a4290e4e9e6b6c52867cf25406979974783ab6d8fc4bde59214e",
+        "size":  48245
+    },
+    {
+        "path":  "public/js/vendor/write-excel-file.min.js",
+        "sha256":  "d57b59731b19d443f6b7333c5af0aa7250c87146a106f8a746f63429e7694c8e",
+        "size":  70844
+    },
+    {
+        "path":  "public/pages/plateforme.html",
+        "sha256":  "7ed418823d4960c6d4a30b20fa9b8859e4e1ba220ea103fd5b98a8f3a47b541f",
+        "size":  103741
+    },
+    {
+        "path":  "public/pages/proprietaire.html",
+        "sha256":  "b36315439bc4de4c74f5111fa6fb9f28918653fa887ab45ea5ad8bd287bbbd06",
+        "size":  124388
+    },
+    {
+        "path":  "rapports/REPRISE_V2_01_CONTROLE_SOCLE.md",
+        "sha256":  "b35d583b393c7324ca57253b83f578fb551e597a4310d564fb1c63235e4b6ecb",
+        "size":  24919
+    },
+    {
+        "path":  "rapports/REPRISE_V2_02A_CORRECTIF_GOUVERNANCE.md",
+        "sha256":  "e8409416896e51c113edd2157b522f0f6dd7684ea2958c976e4e1c3c0f3429c1",
+        "size":  15321
+    },
+    {
+        "path":  "rapports/REPRISE_V2_02A_GOUVERNANCE.md",
+        "sha256":  "ecc30b83653407b0e796052719975b366f307bded5839996676c853d2fd63dc6",
+        "size":  10754
+    },
+    {
+        "path":  "rapports/reference/MADRASSAOS_AUDIT_GLOBAL.md",
+        "sha256":  "8223244075facfc94b56693c41940c3eb7852a2eb188219daa8e78b469f313bf",
+        "size":  62540
+    },
+    {
+        "path":  "rapports/reference/MADRASSAOS_IMPORT_EXPORT_MATRIX.md",
+        "sha256":  "ef2253d129f0dc698ced6fc03b27c61c0070715e3232c6e446a2f5400a2b8e16",
+        "size":  20280
+    },
+    {
+        "path":  "rapports/reference/MADRASSAOS_MASTER_REFERENCE.md",
+        "sha256":  "1a77d25f0424d6a3f14cd90a6ea01343fb0b86f38f6c0af92db088a856070936",
+        "size":  37248
+    },
+    {
+        "path":  "rapports/reference/MADRASSAOS_ROADMAP.md",
+        "sha256":  "375719061bb411fff41ded5ca7263980c575ab2b3c1ee46b0ea3831784006f03",
+        "size":  24734
+    },
+    {
+        "path":  "screenshots/01-accueil.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "screenshots/01-initial-localstorage.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "screenshots/01-login-superadmin.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "screenshots/01-superadmin-login.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "screenshots/02-dashboard-superadmin.png",
+        "sha256":  "cfcb26784f4b839e74952907dff2b319033aa6678fae4d30c288a7978f4440c4",
+        "size":  104629
+    },
+    {
+        "path":  "screenshots/02-gestion-enseignant.png",
+        "sha256":  "69166412d6a5da48226ae425c4bfbed13036f1aea57423e0d9151ee1c50ba7b8",
+        "size":  42135
+    },
+    {
+        "path":  "screenshots/apres-f5.png",
+        "sha256":  "1414a2aff911264a1a2936dde6080bb2b3c9b1e48a775c7d3ef0a00327e2e3ae",
+        "size":  104161
+    },
+    {
+        "path":  "screenshots/final-state.png",
+        "sha256":  "14246008dd363a55228076c22628b60fb2d03353496d8e138f695414619ceba2",
+        "size":  108319
+    },
+    {
+        "path":  "scripts/create-manifest-v21.cjs",
+        "sha256":  "ecbadb7cb56aeac9421572fa0de9079d90d23da4d5dbcb018c0505b7f63c73f9",
+        "size":  1097
+    },
+    {
+        "path":  "scripts/create-manifest-v22.cjs",
+        "sha256":  "57aacd96c6fd6367f8a9b944b8b9e1e7a52932baf892a6d5bcdc4ee9fdff7dc8",
+        "size":  1163
+    },
+    {
+        "path":  "scripts/create-manifest-v261.cjs",
+        "sha256":  "eeeda4d7cbbf197a1a890f0fe6d38de530f592a24a4891d55b28d98fa4ef3992",
+        "size":  1169
+    },
+    {
+        "path":  "scripts/create-manifest-v262.cjs",
+        "sha256":  "b5078f5e1e90f002715ca4ce44e2bf0afcae420ef12917fba41b7d0b34905e47",
+        "size":  1165
+    },
+    {
+        "path":  "scripts/create-manifest-v27.cjs",
+        "sha256":  "c9f399610c00606f1b0b2cfb2fecd7802f44a72272b44f91d3e2c362c13d8052",
+        "size":  1161
+    },
+    {
+        "path":  "scripts/create-manifest-v271.cjs",
+        "sha256":  "379ad542cb6f7cbfe75c07cf9804cbb9ef636cd0d0df6884139bc39894ce69d6",
+        "size":  1165
+    },
+    {
+        "path":  "scripts/create-manifest-v311.cjs",
+        "sha256":  "1f8d2756d9edf8f620805861117b69deb8e89d3a3ea00909731a30d2d27640a2",
+        "size":  1210
+    },
+    {
+        "path":  "scripts/create-manifest-v3114.cjs",
+        "sha256":  "73813171719905e2fe09b16f125dfdf6616b2b5738420eef89ca0b848ab77640",
+        "size":  1057
+    },
+    {
+        "path":  "scripts/create-manifest-v3115.cjs",
+        "sha256":  "d9c399cd94d6d772ed62aff0fc8ab2b5a899f574954db50764514e3c519a6df9",
+        "size":  1057
+    },
+    {
+        "path":  "scripts/create-manifest-v312.cjs",
+        "sha256":  "fa9f5b6a98eb8b9006ba86b435030a40e0799f1d5b42f19b821af5355c01416f",
+        "size":  1210
+    },
+    {
+        "path":  "scripts/create-manifest-v313.cjs",
+        "sha256":  "18a529e2b6d9e26734b6cc69baebb8effa28cc8c35c534877355d925b3fb591d",
+        "size":  1056
+    },
+    {
+        "path":  "scripts/create-manifest-v314.cjs",
+        "sha256":  "1cd8e5268a3a54cdf7700e0bb8e52cbe784aa68839e682b1a601daf187ed812e",
+        "size":  1043
+    },
+    {
+        "path":  "scripts/create-manifest-v316.cjs",
+        "sha256":  "e496924cd4af1038920fa831a048565115cdabb3cff4c9c4cf466d6460e7601a",
+        "size":  1218
+    },
+    {
+        "path":  "scripts/create-manifest-v318.cjs",
+        "sha256":  "6f4781d319ef74e19629d78dce431fc1cc0dc3002fe1b017a5079515b95c4ac6",
+        "size":  1218
+    },
+    {
+        "path":  "scripts/create-manifest-v319.cjs",
+        "sha256":  "e88b96ec744606b751c4dce88114cac10c999c7dcaaf01fd164b4a3d3a0f1579",
+        "size":  1218
+    },
+    {
+        "path":  "scripts/debug-test24.cjs",
+        "sha256":  "cc4b4b3864ad1e3af429dd0958cacc81811fab2d7a555ac45ba07e52e1dc513c",
+        "size":  3722
+    },
+    {
+        "path":  "scripts/diagnostic-a-screenshots.cjs",
+        "sha256":  "8af511e7c1faf916530dcef124544a6e0de5f542b01be0fe9a1131674607676a",
+        "size":  5271
+    },
+    {
+        "path":  "scripts/diagnostic-appel-f5.cjs",
+        "sha256":  "3f061078b6ac2c03914950c55088442c855c587d202390e01a345ccefb7720f8",
+        "size":  13985
+    },
+    {
+        "path":  "scripts/diagnostic-b-parent-enfant.cjs",
+        "sha256":  "fff25c276d2ba0e0076ac07f20954f0aa65a65c09321400ffd2a56144214f885",
+        "size":  10251
+    },
+    {
+        "path":  "scripts/diagnostic-c-session.cjs",
+        "sha256":  "1d223d378d36f220fa5fc8962fcfdbe149a09dee89409a0e9b416aad65521c16",
+        "size":  9188
+    },
+    {
+        "path":  "scripts/diagnostic-d-inventaire.cjs",
+        "sha256":  "27887f77cda55e0678f36a4d8f95f128503dfaf32570930e4c5ae574474c2bf1",
+        "size":  13816
+    },
+    {
+        "path":  "scripts/diagnostic-e-securite.cjs",
+        "sha256":  "0d3080c9efb1b810ce285839d42a0c0d6fb67727dbe160504703aa87699b807a",
+        "size":  10640
+    },
+    {
+        "path":  "scripts/diagnostic-invoice.cjs",
+        "sha256":  "02e23ce6889a77bcd55910490dff09adcc671c49162a1c5b9f4739e5dc32628a",
+        "size":  4330
+    },
+    {
+        "path":  "scripts/diagnostic-json.cjs",
+        "sha256":  "fbdc1b5b339572a088e0baf9139842a85fb26e4219138dbe935276f591a8f970",
+        "size":  3270
+    },
+    {
+        "path":  "scripts/diagnostic-json2.cjs",
+        "sha256":  "6b0c89754ccdc376865d3a8390651827b66e0104e9f5353cc820c9b4abe1a084",
+        "size":  3596
+    },
+    {
+        "path":  "scripts/diagnostic-sequence-appel-devoir.cjs",
+        "sha256":  "992d2252318ac1d77711089655cb3ba96cd884062a18717a2447aea9507f5b7b",
+        "size":  17128
+    },
+    {
+        "path":  "scripts/generer-catalogue.cjs",
+        "sha256":  "97e2442dcff52ee597b4eb08444822712d020916ce123358d6fc765cc6d43d22",
+        "size":  7776
+    },
+    {
+        "path":  "scripts/package-v22.cjs",
+        "sha256":  "b92fb14153467f08e66c28af20a75794a20184750a35c55eb56cd850fbd967e0",
+        "size":  979
+    },
+    {
+        "path":  "scripts/package-v261.cjs",
+        "sha256":  "9d7908b8cb4467bfdd1f5b9d8a0ca706fb4b18267abf566b191fb8bc4181160d",
+        "size":  890
+    },
+    {
+        "path":  "scripts/package-v262.cjs",
+        "sha256":  "cf9b72cc5dc23b222ba666ba99f75d0dca96510a810fd611f41e512bdc5ff758",
+        "size":  890
+    },
+    {
+        "path":  "scripts/package-v27.cjs",
+        "sha256":  "de042ec042f2cc3c16fa70ffae1861f8adc5e214bc3ccb93802dbeb6200b0765",
+        "size":  888
+    },
+    {
+        "path":  "scripts/package-v271.cjs",
+        "sha256":  "380e8a3f8426b0fdfe466cb83791add0ceebf95a2264993b94fb52a81ec9c9d0",
+        "size":  890
+    },
+    {
+        "path":  "scripts/package-v312.cjs",
+        "sha256":  "323b296890d3225ed75d703ff42a6fb575c806edef855bf2e66ba531f4a77464",
+        "size":  893
+    },
+    {
+        "path":  "scripts/recette-audit-complet.cjs",
+        "sha256":  "93fb63f3dc3f56ec47275a0ff43cd82ae54a81b81f74bd3e9796974bc5581961",
+        "size":  2677
+    },
+    {
+        "path":  "scripts/recette-complement.cjs",
+        "sha256":  "4e1db5e766111223e4cf671364318814e2a4f1f8a35bce732ad83929a40153da",
+        "size":  7551
+    },
+    {
+        "path":  "scripts/recette-e2e-v315.cjs",
+        "sha256":  "0a6a35364e9531b72124b913009c6091a2600adaf8c45b39b79b550215f94667",
+        "size":  17859
+    },
+    {
+        "path":  "scripts/recette-eleve-v315.cjs",
+        "sha256":  "ae1537282865e435de4ce9e8147aaafd4de9fe9c9d334287c6a97c0f340657e2",
+        "size":  44979
+    },
+    {
+        "path":  "scripts/recette-finance-v315.cjs",
+        "sha256":  "9aafff3c177a56575be57a0a154af41ca59c129ca762375afb666a77819dd930",
+        "size":  31020
+    },
+    {
+        "path":  "scripts/recette-gestion.cjs",
+        "sha256":  "87ac4447b3021603db86ca98182da51e92fe4b819955d476d5cccb31530e484b",
+        "size":  8481
+    },
+    {
+        "path":  "scripts/recette-gouvernance-v22.cjs",
+        "sha256":  "3dfdb7a9039b62286cc7743645ea697610f84449e0a8f2428057de75f05f205f",
+        "size":  12665
+    },
+    {
+        "path":  "scripts/recette-gouvernance-visible.cjs",
+        "sha256":  "e3058c7687e6effd49e34797c6eef61a1103fd6a9748e1d29b2e2a9253b3c873",
+        "size":  6240
+    },
+    {
+        "path":  "scripts/recette-gouvernance.cjs",
+        "sha256":  "71d34751660c73b1457936faaf605a4ca073e306fc00ab41666b29182efc7034",
+        "size":  9333
+    },
+    {
+        "path":  "scripts/recette-identite-v3.cjs",
+        "sha256":  "4e052f24cc020df3669d0d244078b129d29c634e31a8cbc258260774d174d58a",
+        "size":  3519
+    },
+    {
+        "path":  "scripts/recette-parent-v315.cjs",
+        "sha256":  "871eb8c120e87a3b6693759b3516c3555a187df3e1788ec14840d54b2c412c8e",
+        "size":  38560
+    },
+    {
+        "path":  "scripts/recette-rattrapage-v315.cjs",
+        "sha256":  "33af9ece094733d45a54e6034d805650bf27bd240b1e077ef0d1120ebb31a013",
+        "size":  23290
+    },
+    {
+        "path":  "scripts/recette-v261-langues.cjs",
+        "sha256":  "d5bdf3b9405af6c444cc43b47091d1c4a0ae7600baceff94590218fe21643db0",
+        "size":  1805
+    },
+    {
+        "path":  "scripts/recette-v262.cjs",
+        "sha256":  "91266af9ddb926ff562d536db168dd292906f0bc30b6b2a2c2126a674cf842d3",
+        "size":  6434
+    },
+    {
+        "path":  "scripts/recette-v27.cjs",
+        "sha256":  "50fde5eeb2103c08c37e0e9201d46132471bde4ac822966d788671fbae61217a",
+        "size":  21412
+    },
+    {
+        "path":  "scripts/recette-v271.cjs",
+        "sha256":  "83c6b4fcab57f07c01ab07fd404a944d1e3df104631e824b41b26b27f064edd5",
+        "size":  21156
+    },
+    {
+        "path":  "scripts/recette-v312-browser.cjs",
+        "sha256":  "c679c299d447d85d11fa975b0de82ea821f8a84df44f55f55d6a459e77cbb7a8",
+        "size":  8427
+    },
+    {
+        "path":  "scripts/recette-v314-ciblee.cjs",
+        "sha256":  "2d0c452a235ef3957860f520ec8448ebaa4110b74bd1610d2d48093e95c347e4",
+        "size":  15848
+    },
+    {
+        "path":  "scripts/recette-v314-creation-ecole-jetable.cjs",
+        "sha256":  "6a7906dbe558280ec8fb8e4aa12f80b5a0635edbad0e803f8f52e5b7a6943623",
+        "size":  25531
+    },
+    {
+        "path":  "scripts/recette-v314-final.cjs",
+        "sha256":  "6da8edc33e40759450b22d20f9c16f5c9bdafe4ca5fd1810cf2c4d3e20e925ae",
+        "size":  22449
+    },
+    {
+        "path":  "scripts/recette-v314-isolation-modules.cjs",
+        "sha256":  "a25d3af510773416474b00cec9b68ebd288564ae39f01413d2495e0046ec13d1",
+        "size":  15321
+    },
+    {
+        "path":  "scripts/recette-v314-lecture-seule.cjs",
+        "sha256":  "369b857a955537d7fc6cdf75ff08af0202c92707d504041c38e271535e281ed0",
+        "size":  18007
+    },
+    {
+        "path":  "scripts/recette-v314-paiement-saas-et-restauration.cjs",
+        "sha256":  "b3ce1bd65d9fa9e75797051cc7fca4e13658798518798be53ab03bf06b7df2d7",
+        "size":  23073
+    },
+    {
+        "path":  "scripts/recette-v314-test-final-isolation.cjs",
+        "sha256":  "067e4f9a2a8cbb842906cb53f5bcaa02f85737f87318c3720566ca5bf1c55324",
+        "size":  12021
+    },
+    {
+        "path":  "scripts/recette-v315-regression-saas.cjs",
+        "sha256":  "e2d9341f63ccd8af412f9c6913265da4a61618bdcbc030cbc399a3c7b403b958",
+        "size":  20572
+    },
+    {
+        "path":  "scripts/retest-enseignant-appel-devoirs.cjs",
+        "sha256":  "65ddd05f7d44c0eb344a25ad9fbc5d8c9537f7049197523635f891a27e49f3e7",
+        "size":  16939
+    },
+    {
+        "path":  "scripts/test-a11y-chromium.cjs",
+        "sha256":  "055ae090464b1289a0d6951c561a73db9ebbdba376a02dc4b82300545ea14bec",
+        "size":  8827
+    },
+    {
+        "path":  "scripts/test-all.cjs",
+        "sha256":  "2d76ee29bd765fbc78e466b872bc9502b8020328131c3480b2b352a6e8c32b1c",
+        "size":  799
+    },
+    {
+        "path":  "scripts/test-capture-eleve.cjs",
+        "sha256":  "089ecf7045ae454809ac9be1b73d23dd28a7fa7216cd2d4c0f5dbf09a658f757",
+        "size":  4196
+    },
+    {
+        "path":  "scripts/test-cloture-v27.cjs",
+        "sha256":  "ba2b9d7d6f4db6d1016f076336bfeacea2f4e6b14c47a19f242a3265b8d303ab",
+        "size":  11395
+    },
+    {
+        "path":  "scripts/test-visuel-v27.cjs",
+        "sha256":  "019aaa3d32ad190ecff589f2aa45276fb27c931db3f116e7229971bc65085752",
+        "size":  5524
+    },
+    {
+        "path":  "scripts/verify-extraction-v262.cjs",
+        "sha256":  "d4bb7512058dbbe742b1311b0516741b8837ce66a0e9ff7da5352062513e14b7",
+        "size":  2036
+    },
+    {
+        "path":  "scripts/verify-extraction-v27.cjs",
+        "sha256":  "b30ef1c2dc843883efead389c4265df944adf449f996ca32ca380fa5c0ea4a93",
+        "size":  2027
+    },
+    {
+        "path":  "scripts/verify-extraction-v271.cjs",
+        "sha256":  "fbf75d6691c126ad76d55f906384758d0947bb0c1c3210df59dcc22a89a999bd",
+        "size":  2036
+    },
+    {
+        "path":  "scripts/verify-extraction.cjs",
+        "sha256":  "d0c27e3e6f41c2389f338f0b30a9065bdb3ddaed80038756b03c477137a924fd",
+        "size":  2040
+    },
+    {
+        "path":  "scripts/verify-manifest-v311.cjs",
+        "sha256":  "2179e796af3513cdd0c349ca5d5d0084b4672fdc6b4b607188bdc5df5e72b710",
+        "size":  1067
+    },
+    {
+        "path":  "scripts/verify-manifest-v3114.cjs",
+        "sha256":  "9e8a598415aa91a79b8aec9169b593c63763e2058c896e5913ad071cbf131f24",
+        "size":  1108
+    },
+    {
+        "path":  "scripts/verify-manifest-v3115.cjs",
+        "sha256":  "31a653e9be3be700619e09390d0b65b3eb6048b09bb65785ab6258bfcf9462c8",
+        "size":  1108
+    },
+    {
+        "path":  "scripts/verify-manifest-v312.cjs",
+        "sha256":  "310e1a096ef1f6037e5672a576c02dae1a7398db878131b280d96eccbc917d63",
+        "size":  1067
+    },
+    {
+        "path":  "scripts/verify-manifest-v316.cjs",
+        "sha256":  "e826bf09dc39e9234b9ba682c75975f7002669145be85f46bb493d53162cd30b",
+        "size":  1065
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/rapport-pilote-qa.json",
+        "sha256":  "f5ceb964dcaba9f70eebe86e6d5d0475ad6d7a7ca99d4623d9efa9544f9b65e6",
+        "size":  6697
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/RAPPORT_PILOTE_QA.md",
+        "sha256":  "1f7d21d0a7accfa173ee4b5362acb4348b5c0ec1f862f000762e21f696c6fed7",
+        "size":  3392
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-01-connexion.png",
+        "sha256":  "6c17c8884a784699deb2f4b5ee424aa85d68b6c6f9f0dd7b077e37cc143db3da",
+        "size":  45266
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-02-role.png",
+        "sha256":  "6c17c8884a784699deb2f4b5ee424aa85d68b6c6f9f0dd7b077e37cc143db3da",
+        "size":  45266
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-03-navigation.png",
+        "sha256":  "6932167f21eb8f1edb8165bf1a5ebd9072080c12f40beeb81fa36f26aaa728d5",
+        "size":  45306
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-04-f5.png",
+        "sha256":  "6932167f21eb8f1edb8165bf1a5ebd9072080c12f40beeb81fa36f26aaa728d5",
+        "size":  45306
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-05-securite.png",
+        "sha256":  "4c5bde0b070300dd5fa926325b75399c5c34bfd5d92339d56b85d39c052ed898",
+        "size":  356746
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-06-notes.png",
+        "sha256":  "6932167f21eb8f1edb8165bf1a5ebd9072080c12f40beeb81fa36f26aaa728d5",
+        "size":  45306
+    },
+    {
+        "path":  "scripts/docs/preuves/recette-pilote-qa-v315/screenshots/pilot-08-capture.png",
+        "sha256":  "6932167f21eb8f1edb8165bf1a5ebd9072080c12f40beeb81fa36f26aaa728d5",
+        "size":  45306
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/rapport-bloc-01b.json",
+        "sha256":  "0dec992f2d3bca2d1034ca581830a5a97b36b47d1e211fc9d33a72b41fc2e6d3",
+        "size":  6871
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/RAPPORT_DIAGNOSTIC_AUTHENTIFICATION_PROPRIETAIRE.md",
+        "sha256":  "9fd943b6c5e448b8b8b98a9dec81a01ae1f2a5e0046c428eceaaae013f0def3e",
+        "size":  3266
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-12-connexion-proprietaire.png",
+        "sha256":  "b3e6851456906cc7229ae7f01134adb1f2c37c0dd4cd55c1b89fa27d990aa7e0",
+        "size":  47450
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-16-support-saas.png",
+        "sha256":  "3d00cfa1d0804029bc13d96dffef88640592a2e4b27da19aecef110f4638e0e9",
+        "size":  42294
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-17-journal-audit.png",
+        "sha256":  "4c5bde0b070300dd5fa926325b75399c5c34bfd5d92339d56b85d39c052ed898",
+        "size":  356746
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01-18-persistance.png",
+        "sha256":  "4c5bde0b070300dd5fa926325b75399c5c34bfd5d92339d56b85d39c052ed898",
+        "size":  356746
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01B-01-ecole.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "scripts/docs/recette-e2e-v315/01-bis-diagnostic/screenshots/B01B-02-proprietaire.png",
+        "sha256":  "f545030e46d1988b41e52d17f36c42eeeb7bfe35fb4dd80b3eb95c33d86803d9",
+        "size":  41722
+    },
+    {
+        "path":  "scripts/fixtures-v3/atlas-v3.png",
+        "sha256":  "0d4867b33614783a2a3394c8c1b4626945840cff2e97207b758a96fefdeca1a4",
+        "size":  318
+    },
+    {
+        "path":  "scripts/fixtures-v3/nour-v3.png",
+        "sha256":  "1dba040d1b104eff0f201a463c089e0ff567d42df2e0e0ca5989696bdfe87109",
+        "size":  349
+    },
+    {
+        "path":  "scripts/qa/micro-01a-verification.cjs",
+        "sha256":  "3d9ccd715d4708a69b3d745d17dc3bcdf51f0079580b6e16f9b9c753513fb0a8",
+        "size":  8438
+    },
+    {
+        "path":  "scripts/qa/micro-01b-superadmin.cjs",
+        "sha256":  "2e0d7afefa1882f143de375803ed0d221d2979fe3612dd314fe483df9316489b",
+        "size":  7394
+    },
+    {
+        "path":  "scripts/qa/micro-01c-create-school.cjs",
+        "sha256":  "82cbd149cde0e4d2f42e7e65aa4bb1f25a3eb0a59b07f64e6114220db429b20e",
+        "size":  6479
+    },
+    {
+        "path":  "scripts/qa/micro-01c-creation-ecole.cjs",
+        "sha256":  "7e620fa092001bd6090a2b3438a30f6ccdb95964ed31f2d114c2785d7fc8b6c1",
+        "size":  13899
+    },
+    {
+        "path":  "scripts/qa/micro-01d-creation-ecole.cjs",
+        "sha256":  "48c7c95f62c21dc0840ef78a4adcd44a216a6ea950d770478d037c13c592356c",
+        "size":  11113
+    },
+    {
+        "path":  "scripts/qa/micro-01e-creation-ecole.cjs",
+        "sha256":  "559d7a1b0f02188c092ad1a7ca5b15a53945413004937aa1938fbd45af809739",
+        "size":  2267
+    },
+    {
+        "path":  "scripts/qa/qa-common.cjs",
+        "sha256":  "52cedc0ba132f9e7ff0307b54ef2858261ec25735d19cfac04dfe1b99949092d",
+        "size":  9673
+    },
+    {
+        "path":  "scripts/qa/test-01E-ter-bis-verification.cjs",
+        "sha256":  "dd7fb12024c29e79b667d1bb65f8b689bfdd3568a797d62a380d9d7fa84e2ecc",
+        "size":  15653
+    },
+    {
+        "path":  "scripts/qa/test-01E-ter-validation.cjs",
+        "sha256":  "8ef315c7e40b8f72cd00c6e37ea31c93e5fee47b11d8a56f3d795b6ef91b86e9",
+        "size":  20448
+    },
+    {
+        "path":  "scripts/qa/test-01F-persistance.cjs",
+        "sha256":  "e92b11f1ae56f511aa9941c13047077249965f1d415342c459774aaedb6a4dc1",
+        "size":  16514
+    },
+    {
+        "path":  "scripts/qa/test-01G-commercial.cjs",
+        "sha256":  "c51fd6a090632985f7d248d166aff931fe3a374a38622e16e2b82c25f608f796",
+        "size":  19947
+    },
+    {
+        "path":  "scripts/qa/test-01H-facturation.cjs",
+        "sha256":  "a2caa17aecea2f71ba86fd59df42ad3f4f59a454dcc05ce64339d8f1fa6a4214",
+        "size":  21373
+    },
+    {
+        "path":  "scripts/qa/test-02A-proprietaire-inventory.cjs",
+        "sha256":  "6a9369e1749689326762c6dea581a2b6f8cfc41cadeca44498016885f729cf10",
+        "size":  28727
+    },
+    {
+        "path":  "scripts/qa/test-02B-config-admin.cjs",
+        "sha256":  "a91710526abf75121573665975d4b9deea7824f16a8dbef105adbf2c380c8a94",
+        "size":  28938
+    },
+    {
+        "path":  "scripts/qa/test-02C-logo-branding.cjs",
+        "sha256":  "dcc21c0e5d59025756e36338ba87bd55cecfd116bc27a7eece7711474b3f0c34",
+        "size":  21299
+    },
+    {
+        "path":  "scripts/qa/test-02D-parametres-etablissement.cjs",
+        "sha256":  "33b069895cce22f657410700c46ece2f51780adf87e01c7d3e9a005f4af66e69",
+        "size":  34473
+    },
+    {
+        "path":  "scripts/qa/test-02E-bis-diagnostic.cjs",
+        "sha256":  "55887569d6009e2af1df3258385ec0e2d0e9f732098640d9eea38442a3c24dcc",
+        "size":  17434
+    },
+    {
+        "path":  "scripts/qa/test-02E-gouvernance-collaborateurs.cjs",
+        "sha256":  "26786d38275e2b14ca880deb13315c08cdd6f4105225290925ade68f041f65b6",
+        "size":  51633
+    },
+    {
+        "path":  "scripts/qa/test-02F-bis-reprise.cjs",
+        "sha256":  "8085aabf6349e5d90ed609a79b39b8f0cc53fea35d3991c47915685ef33625f4",
+        "size":  28638
+    },
+    {
+        "path":  "scripts/qa/test-02F-nomination-directeur-general.cjs",
+        "sha256":  "adef87f622bf552e35696bc1c1073fdb7857273c4c20b9687db0acccaccdfe04",
+        "size":  33301
+    },
+    {
+        "path":  "scripts/qa/test-02F-ter-finalisation.cjs",
+        "sha256":  "0fc19883ce4cd6d8fa670bfeb387d9ee029905144a37ff7d8e59e911f943bb94",
+        "size":  25474
+    },
+    {
+        "path":  "scripts/qa/test-auth-proprietaire-v2.cjs",
+        "sha256":  "93be33c0c7ca82d5d993b424f0c30407c3a7acb647d506baa9d37f532a81de00",
+        "size":  9121
+    },
+    {
+        "path":  "scripts/qa/test-auth-proprietaire.cjs",
+        "sha256":  "4bdaa7a8c430ddbdf3966961537af0f95364a2ac76197794e54a6b28d348dfb5",
+        "size":  10255
+    },
+    {
+        "path":  "scripts/qa/test-bloc-00-preparation.cjs",
+        "sha256":  "19a0e260620838e770a38f976e3dc6032bf652c9c9806dcf2f7ac8b8dfd147a1",
+        "size":  8050
+    },
+    {
+        "path":  "scripts/qa/test-bloc-01-super-admin.cjs",
+        "sha256":  "f818db0a84adf9956a97219a72036f96a271b6853acb05464512e35f0da085e1",
+        "size":  26473
+    },
+    {
+        "path":  "scripts/qa/test-bloc-01-ter-persistante.cjs",
+        "sha256":  "e988d0b7be966551271b9261a0c730c9216f53a173ce4ea6832a859864753ee9",
+        "size":  29080
+    },
+    {
+        "path":  "scripts/qa/test-bloc-01b-diagnostic-auth.cjs",
+        "sha256":  "24003fb699d78510d2561d5448acf05df2bc5393bafaf404f8eb0960e80cda58",
+        "size":  10043
+    },
+    {
+        "path":  "scripts/qa/test-bloc-01bis-diagnostic-auth.cjs",
+        "sha256":  "44dd5ee64a1163ffed7ce8c0b90f5758d96d722d576d1235cbb07d578617d997",
+        "size":  7057
+    },
+    {
+        "path":  "scripts/qa/test-bloc-01ter-persistante.cjs",
+        "sha256":  "9d3f7f3268ed460bc89b7222c75a250497c78d5ca009934256dadf520e96894f",
+        "size":  15535
+    },
+    {
+        "path":  "scripts/qa/test-creation-ecole.cjs",
+        "sha256":  "eb8487069efde0bd84adc354a0b401d1ab7b4dd2a6d8411c0763eb6cfe31d34e",
+        "size":  7288
+    },
+    {
+        "path":  "scripts/qa/test-creation-proprietaire.cjs",
+        "sha256":  "8f4140aca62ec0a66e352bcb3ecb42d78cb4f6f11b7ed1c15316a4f68c8e6435",
+        "size":  14139
+    },
+    {
+        "path":  "scripts/qa/test-diagnostic-auth.cjs",
+        "sha256":  "7656599b4d395144d8346a4dc6c09188818fde6d5d05d3abba724ccdbd89a48a",
+        "size":  13248
+    },
+    {
+        "path":  "scripts/qa/test-pilote-qa.cjs",
+        "sha256":  "c29840fc51ada796a1c4943a58f9990954971a96a2cb01c311c239a5a55766dc",
+        "size":  6611
+    },
+    {
+        "path":  "scripts/qa/test-validation-final.cjs",
+        "sha256":  "222481bdb59b6066687883c1a0a1e0b6d77d059882c36dfaeb28d32cc406d824",
+        "size":  18449
+    },
+    {
+        "path":  "scripts/qa/test-validation-navigateur.cjs",
+        "sha256":  "661bd15be9b449fb654e22c95790db545c8aa35c25d1c4a9b80b58e2ddd01baf",
+        "size":  16551
+    },
+    {
+        "path":  "scripts/qa/update-anomalies-02F.cjs",
+        "sha256":  "4817e135ec92e2aee0c43521492ab658714035116407ec1166fe03e421cc993e",
+        "size":  4623
+    },
+    {
+        "path":  "scripts/qa/verification-manuelle-final.cjs",
+        "sha256":  "477649703baf0b3d43a77b651755f5980a52ae55552688ab2e8e859a8b751920",
+        "size":  17056
+    },
+    {
+        "path":  "scripts/qa/verification-manuelle-v2.cjs",
+        "sha256":  "c2f4ec7b8b1cc4e06a19b43d9fd9519da84244ef39e8732b9f8e3a92a7bfa5dc",
+        "size":  12174
+    },
+    {
+        "path":  "scripts/qa/verification-manuelle.cjs",
+        "sha256":  "f3c172f96013663484a27d6144afed9715b0f08243e7c0a3af6bc6129329718c",
+        "size":  9565
+    },
+    {
+        "path":  "tests/c05-pedagogie.cjs",
+        "sha256":  "dba22670693b9ee4f4f75c9dc07c60dae8053ef4ce5565a8345571eb0296479f",
+        "size":  142598
+    },
+    {
+        "path":  "tests/c06-2a-apercu-xlsx.cjs",
+        "sha256":  "7dca4de466da23cc3dd993e49cf4ef9b55a8d7f9058291e1212e01068a64e747",
+        "size":  25488
+    },
+    {
+        "path":  "tests/c06-2b-commit-import.cjs",
+        "sha256":  "45b7e71fec1a8a581b196da8c2b99cf323ac97c40b3759bd47fcc15d3c2a6fa3",
+        "size":  44360
+    },
+    {
+        "path":  "tests/c06-2c-export-xlsx.cjs",
+        "sha256":  "a1fde00d9845b28ff812b21de426096372e688ffb76212b9d5102ee3d91a3287",
+        "size":  33962
+    },
+    {
+        "path":  "tests/c06-administration.cjs",
+        "sha256":  "42c3bf639e36805a6ac8426e2e6f1e25c83156d78108c20d012ad51f98af964d",
+        "size":  94274
+    },
+    {
+        "path":  "tests/c06-gouvernance-canonique.cjs",
+        "sha256":  "efb49ff56f3add38d7c6251c52f846d390083ea54532de79f2944d9cb8087311",
+        "size":  37846
+    },
+    {
+        "path":  "tests/diag-audit-a05-a08-b.cjs",
+        "sha256":  "a3ace9825155639a5655f380cf9872cad80817e8860b2924856a574b6deb7737",
+        "size":  7589
+    },
+    {
+        "path":  "tests/diag-audit-a05-a08.cjs",
+        "sha256":  "c7eb6dfcd3b8b78ed24023ff133702bfaacab5b2e29b180c86fb0750d801b479",
+        "size":  7536
+    },
+    {
+        "path":  "tests/gestion-complement.cjs",
+        "sha256":  "3c9bdbd9fd0cf2cc04eff815e5aaa62b39440de7a8937c82f2f2d75b549a0251",
+        "size":  20262
+    },
+    {
+        "path":  "tests/gestion-metiers.cjs",
+        "sha256":  "563255bfb4dfd6717a7e14d5ff7cdff87a15784f7772cb71976736385702fa08",
+        "size":  19807
+    },
+    {
+        "path":  "tests/gestion-notes-excel.cjs",
+        "sha256":  "0d424cbb915e97efa1db8be12f0611102af177b149eb4aac536a00920f0f8163",
+        "size":  5401
+    },
+    {
+        "path":  "tests/gestion-rendu.cjs",
+        "sha256":  "b6fa8ac870db5b810e9525a2d4ea982dd2c9817577256546fd9d98ee615592f6",
+        "size":  7632
+    },
+    {
+        "path":  "tests/gestion-restauration.cjs",
+        "sha256":  "61aa0c8184e65d181f572132a14d5980a53235caabb26ef74faaef99cd0d670a",
+        "size":  4499
+    },
+    {
+        "path":  "tests/langues-parcours.cjs",
+        "sha256":  "497b24ad70e600ae40bb6e3c01ff68fc8be6a26f140f4b83a7bb30b6e363a0f3",
+        "size":  18632
+    },
+    {
+        "path":  "tests/parcours.cjs",
+        "sha256":  "1f35d20d7329c305b93868dc6bc584416fbc98b0df9e0b6a432153ae946d44cf",
+        "size":  17932
+    },
+    {
+        "path":  "tests/pedagogie-parcours.cjs",
+        "sha256":  "8b7e9c7e1d7efa042d4e1e394a6755cba2511a4b807b084643b97383ae845e37",
+        "size":  55792
+    },
+    {
+        "path":  "tests/proprietaire-parcours.cjs",
+        "sha256":  "582d40fee214927bd4969fcceff6fdad7e4040fb6298669c218377fd8e145444",
+        "size":  28839
+    },
+    {
+        "path":  "tests/recette-a05-personnel-navigateur.cjs",
+        "sha256":  "ecfb20108f4dfab2069869c89393bac7155dca016c811e05d756b7a741ecb3b1",
+        "size":  15210
+    },
+    {
+        "path":  "tests/recette-c05-v2-preuves.cjs",
+        "sha256":  "a12bb909e72893d2ac0ac0af4af89bb97ff3b3d7fc4f77942a768fa96d0e7de2",
+        "size":  18123
+    },
+    {
+        "path":  "tests/recette-c06-2a-navigateur.cjs",
+        "sha256":  "4f01cf6b54f20b3e734750f638d0b7f6a09a95024a461e84c0fb67da6561e382",
+        "size":  17331
+    },
+    {
+        "path":  "tests/recette-c06-2b-navigateur.cjs",
+        "sha256":  "ae2d5b4c98505148033fbac61f48735fa7ae34d2824ed0796611f753880698bc",
+        "size":  20068
+    },
+    {
+        "path":  "tests/recette-c06-2c-navigateur.cjs",
+        "sha256":  "1884f46d878a7b0bca5c8873c1c54d13fd51b1fd5c47ed640643e5729387d828",
+        "size":  22590
+    },
+    {
+        "path":  "tests/recette-c06-v1-preuves.cjs",
+        "sha256":  "981db712182a700226afdf7a89dfaa1c0f821ff96a08caf891211555b55913a7",
+        "size":  10167
+    },
+    {
+        "path":  "tests/recette-post-audit-preuves.cjs",
+        "sha256":  "e44ca8053c0da0ad4427c1fd993902d231a7ad445409e6faadd8a003218b404a",
+        "size":  15132
+    },
+    {
+        "path":  "tests/recette-v8-navigateur.cjs",
+        "sha256":  "0ec8fd5b4abfdcddbc5894ee5dce5ccea9df5e91cc30ba280b24e656cb64c2a0",
+        "size":  13153
+    },
+    {
+        "path":  "tests/regressions-c01-c02.cjs",
+        "sha256":  "9feb51df95cc40ccaac4528a727d7d5a07cf73ddbee06cff7e7074c129a0b18e",
+        "size":  16395
+    },
+    {
+        "path":  "tests/regressions-c03-support.cjs",
+        "sha256":  "d1417330989e9b207f308d4f31f23aabe9fe8e307af7e1a541cb49b9187121a2",
+        "size":  14813
+    },
+    {
+        "path":  "tests/regressions-c04-etape-1.cjs",
+        "sha256":  "953a6a090565b6d82682ca272df9b01bfc910f3e998a6903e6b8ae4205548e23",
+        "size":  24088
+    },
+    {
+        "path":  "tests/regressions-c04-etape-2.cjs",
+        "sha256":  "56ab8d3074e5049aa63742694ef334eecae7070a9eed884282eb6bbc45c6052c",
+        "size":  39453
+    },
+    {
+        "path":  "tests/regressions-c04-etape-3.cjs",
+        "sha256":  "6d0c9e2426f1641111cb6fa8749a625649017a4075b65c2570daba230136a13a",
+        "size":  63918
+    },
+    {
+        "path":  "tests/regressions-v262.cjs",
+        "sha256":  "24116762b8f602eeead6334e68a22231dcb7d07da3f93456758a1cfadcf09252",
+        "size":  12137
+    },
+    {
+        "path":  "tests/regressions-v27.cjs",
+        "sha256":  "622a3560577dccb6432a47ced58bf92d4cb1f5fba905f698cfc3c705a0cebc42",
+        "size":  22663
+    },
+    {
+        "path":  "tests/regressions-v271.cjs",
+        "sha256":  "df6707cdfb54d12786b8c754c69e1c7e8ff6c505e87974c73028c839d44dacbb",
+        "size":  19557
+    },
+    {
+        "path":  "tests/secretariat-parcours.cjs",
+        "sha256":  "3ffd7db752122348053a48419c33c00bef6c85a43c563aa184d9867a027c19c5",
+        "size":  39873
+    },
+    {
+        "path":  "tests/serveur-routes.cjs",
+        "sha256":  "1930e38aa75952a475480740145f22eaa6381c0050463b0a0058edabf54f51bb",
+        "size":  1979
+    },
+    {
+        "path":  "tests/helpers/gestion-fixture.cjs",
+        "sha256":  "2b2c0c939aa2009af27853707748299feb8fa345430dd49214cfae538c0c1067",
+        "size":  3603
+    },
+    {
+        "path":  "tests/helpers/xlsx-fixture.cjs",
+        "sha256":  "82aff62766763e270f46b64a923efbbdf8d588703e30b48636992a6cd7ea3615",
+        "size":  2647
+    }
+]
